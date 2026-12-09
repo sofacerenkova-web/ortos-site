@@ -1287,6 +1287,28 @@ a.way{display:block;color:inherit}.way .more{display:inline-block;margin-top:16p
 /* первый экран — ровно на высоту окна */
 .hv{min-height:100vh!important;min-height:100svh!important;box-sizing:border-box;display:flex;align-items:center;padding-bottom:clamp(110px,14vh,180px)!important}
 @media (max-width:980px){.hv{min-height:auto!important}}
+/* видео на первом экране */
+.hv-media video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 50%}
+/* ===== мобильный первый экран ===== */
+@media (max-width:980px){
+ .hv{display:block!important;min-height:0!important;padding:84px 0 70px!important}
+ .hv-media{position:relative!important;top:auto!important;right:auto!important;bottom:auto!important;width:auto!important;height:auto!important;aspect-ratio:16/11;margin:0 12px 18px!important;border-radius:22px;overflow:hidden;box-shadow:0 20px 44px -28px rgba(13,43,58,.55)}
+ .hv-media::after{display:none!important}
+ .hv-in{padding-inline:var(--gut,20px)!important}
+ .hv-copy{max-width:none!important}
+ .hv .t-display{font-size:clamp(32px,8.6vw,44px)!important;line-height:1.06}
+ .hv .rot{font-size:.9em!important;max-width:100%}
+ .hv-lead{font-size:16px!important;margin-top:14px!important}
+ .hv-act{margin-top:20px!important;gap:10px!important}
+ .hv-act .pill{width:100%;min-height:52px}
+ .hv-feat{margin-top:22px!important;display:grid!important;grid-template-columns:1fr 1fr;gap:12px 14px!important}
+ .hv-feat li{font-size:12.5px!important}
+ .hv-feat li:last-child{grid-column:1/-1}
+ .hv-feat svg.li{width:24px!important;height:24px!important}
+ .hv-wave{height:70px!important}
+ .rb-hero{left:0!important;width:100%!important;height:140px!important;opacity:.8}
+}
+@media (min-width:600px) and (max-width:980px){.hv-media{aspect-ratio:16/8}}
 
 </style>
 <style id="hdr-v2">
@@ -1422,7 +1444,7 @@ html.a11y .hv-media::after{background:linear-gradient(90deg,var(--mist) 0%,var(-
 <main class="page is-on" id="page-home" data-key="home" data-hash="glavnaya" data-path="./index.html" data-title="ОРТОС — реабилитация и протезирование в Сибири | стационар и протезное производство" data-desc="ОРТОС — реабилитационный центр и протезное производство в одном здании. Принимаем пациентов со всей Сибири и из других регионов России. С 1995 года, без квоты и группы инвалидности.">
 
 <section class="hv" aria-label="Первый экран">
-  <div class="hv-media" aria-hidden="true"><img src="./assets/img/img-22-ef86933bce.webp" alt="" width="1400" height="933" fetchpriority="high"></div>
+  <div class="hv-media" aria-hidden="true"><video class="hv-video" src="./assets/video/video-01-88904a639a.mp4" poster="./assets/img/img-03-84896675ca.webp" autoplay muted loop playsinline preload="auto"></video></div>
   <svg class="hv-wave" viewBox="0 0 1440 240" preserveAspectRatio="none" aria-hidden="true"><path class="w-fill" d="M0 214 C 420 250 920 242 1440 150 V240 H0z"/></svg>
   <canvas class="rb rb-hero" aria-hidden="true" data-c="crimson" data-y0=".98" data-y1=".22" data-curve=".05" data-waves="1" data-band=".22" data-lines="44" data-alpha=".95" data-twist="1.7" data-fade="left" data-w="1.25"></canvas>
   <canvas class="rb rb-hero2" aria-hidden="true" data-c="pale" data-y0=".7" data-y1=".86" data-curve=".1" data-waves="1.6" data-band=".2" data-lines="26" data-alpha=".42" data-twist="1.1" data-fade="both" data-w=".9" data-speed=".8"></canvas>
