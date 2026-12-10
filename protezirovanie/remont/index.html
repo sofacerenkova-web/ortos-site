@@ -1137,77 +1137,6 @@ main.pg2 .rel a:hover{background:var(--ink);color:#fff}
 @media (max-width:400px){main.pg2 .phero .facts{grid-template-columns:1fr}}
 
 </style>
-<style id="hdr-v2">
-.hdr.hdr2{background:transparent!important;box-shadow:none!important;border:0!important;padding-top:12px;-webkit-backdrop-filter:none!important;backdrop-filter:none!important}
-.hdr2 .h2-card{display:grid;grid-template-columns:auto minmax(0,1fr) auto;align-items:stretch;gap:clamp(12px,1.6vw,26px);background:#fff;border-radius:26px;box-shadow:0 14px 40px -24px rgba(13,43,58,.4),0 1px 3px rgba(13,43,58,.05);padding:10px clamp(12px,1.4vw,20px) 10px 10px;transition:padding .35s var(--ease),border-radius .35s}
-.hdr2 .h2-logo{display:flex;align-items:center;gap:12px;padding:6px clamp(8px,1vw,16px);border:0;box-shadow:none;background:none}
-.hdr2 .h2-logo .brand-mark{width:clamp(40px,3.6vw,54px);height:auto}
-.hdr2 .h2-logo .brand-word{width:clamp(96px,8.4vw,128px);height:auto;display:block}
-.hdr2 .h2-logo .brand-sub{display:block;font-size:11.5px;color:var(--muted);margin-top:3px;white-space:nowrap}
-.hdr2 .h2-main{display:flex;flex-direction:column;justify-content:center;gap:8px;min-width:0}
-.hdr2 .h2-top{display:flex;align-items:center;gap:clamp(8px,1vw,16px);flex-wrap:nowrap;overflow:hidden;max-height:70px;transition:max-height .35s var(--ease),opacity .3s}
-.hdr2 .h2-info{display:flex;align-items:center;gap:10px;font-size:13.5px;line-height:1.3;color:var(--ink);white-space:nowrap}
-.hdr2 .h2-ic,.hdr2 .h2-round{flex:0 0 auto;width:42px;height:42px;border-radius:50%;background:var(--mist);display:grid;place-items:center;color:var(--crimson);transition:background .3s,color .3s}
-.hdr2 svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
-.hdr2 svg.fill{fill:currentColor;stroke:none}
-.hdr2 .h2-round{color:var(--ink)}
-.hdr2 .h2-round:hover{background:var(--ink);color:#fff}
-.hdr2 .h2-eye{display:inline-flex;align-items:center;gap:8px;height:42px;padding:0 16px 0 12px;border:0;border-radius:999px;background:var(--mist);color:var(--ink);font:inherit;font-size:13.5px;cursor:pointer;white-space:nowrap;margin-left:auto;transition:background .3s}
-.hdr2 .h2-eye svg{width:26px;height:26px;color:var(--ink)}
-.hdr2 .h2-eye:hover,.hdr2 .h2-eye[aria-pressed="true"]{background:var(--mist-2)}
-.hdr2 .h2-eye[aria-pressed="true"] span::after{content:" ✓";color:var(--crimson)}
-.hdr2 .h2-bot{display:flex;align-items:center;gap:16px;min-width:0}
-.hdr2 .nav{margin:0;gap:4px;flex-wrap:nowrap}
-.hdr2 .nav>a,.hdr2 .nav .dd>a{display:inline-flex;align-items:center;gap:6px;padding:10px 18px;border-radius:999px;font-size:15px;font-weight:500;color:var(--ink);transition:background .3s,color .3s,box-shadow .3s}
-.hdr2 .nav>a::after,.hdr2 .nav .dd>a::after{display:none!important}
-.hdr2 .nav>a:hover,.hdr2 .nav .dd>a:hover{background:var(--mist)}
-.hdr2 .nav>a.is-on,.hdr2 .nav .dd>a.is-on{background:var(--bay-2);color:#fff;font-weight:700;box-shadow:0 10px 22px -12px rgba(46,120,150,.9)}
-.hdr2 .nav .chev{width:11px;height:11px;stroke-width:1.8}
-.hdr2 .dd-menu{top:calc(100% + 6px)}
-.hdr2 .h2-side{display:flex;flex-direction:column;align-items:flex-end;justify-content:center;gap:8px}
-.hdr2 .h2-cta{display:inline-flex;align-items:center;justify-content:center;height:52px;padding:0 30px;border-radius:999px;background:linear-gradient(180deg,var(--crimson-2),var(--crimson));color:#fff;font-weight:700;font-size:15px;white-space:nowrap;box-shadow:0 14px 30px -14px rgba(182,16,58,.75);transition:transform .3s var(--ease),box-shadow .3s}
-.hdr2 .h2-cta:hover{transform:translateY(-2px)}
-.hdr2 .h2-tel{font-weight:800;font-size:clamp(16px,1.3vw,19px);color:var(--ink);white-space:nowrap;letter-spacing:.01em;padding-right:4px}
-.hdr2 .burger{align-self:center}
-.hdr.hdr2.is-scrolled .h2-top{max-height:0;opacity:0}
-.hdr.hdr2.is-scrolled .h2-card{padding-block:6px}
-.hdr.hdr2.is-scrolled .h2-side .h2-cta{height:44px}
-@media (max-width:1400px){.hdr2 .h2-eye span{display:none}.hdr2 .h2-eye{padding:0 10px}}
-@media (max-width:1280px){.hdr2 .h2-info:nth-of-type(2){display:none}.hdr2 .nav>a,.hdr2 .nav .dd>a{padding:9px 13px;font-size:14.5px}}
-@media (max-width:1180px){.hdr2 .h2-eye span{display:none}.hdr2 .h2-eye{padding:0 12px}.hdr2 .h2-logo .brand-sub{display:none}.hdr2 .nav>a,.hdr2 .nav .dd>a{padding:8px 10px;font-size:14px}.hdr2 .h2-tel{font-size:15px}}
-@media (min-width:981px){.hdr2 .burger{display:none}}
-@media (max-width:980px){
- .hdr2 .h2-card{grid-template-columns:auto 1fr auto;border-radius:20px;align-items:center;padding:8px 10px}
- .hdr2 .h2-main{display:none}
- .hdr2 .h2-side{justify-self:end}
- .hdr2 .h2-top,.hdr2 .nav{display:none}
- .hdr2 .h2-main{align-items:flex-end}
- .hdr2 .h2-side .h2-cta{display:none}
- .hdr2 .h2-bot{justify-content:flex-end}
- .hdr2 .h2-logo{border:0;padding:4px 6px;background:none}
-}
-@media (max-width:480px){.hdr2 .h2-tel{font-size:14px}}
-/* под новую высоту шапки */
-@media (min-width:981px){.hv{padding-top:clamp(190px,22vh,220px)!important}.hv-media{top:0!important}.phero{padding-top:clamp(200px,24vh,240px)!important}}
-@media (max-width:980px){.hv{padding-top:96px!important}.phero{padding-top:110px!important}}
-/* версия для слабовидящих */
-html.a11y{font-size:118%}
-html.a11y body{--muted:#1E2F37;--text:#06161D;--line:rgba(13,43,58,.35);letter-spacing:.01em}
-html.a11y body a:not(.btn):not(.h2-cta):not(.pill):not(.way):not(.duo-p){text-decoration:underline;text-underline-offset:3px}
-html.a11y canvas.rb,html.a11y .hero-ribbon{display:none!important}
-html.a11y *{animation:none!important;transition:none!important}
-html.a11y .hv-media::after{background:linear-gradient(90deg,var(--mist) 0%,var(--mist) 40%,rgba(237,242,243,.6) 70%)!important}
-</style>
-<style id="final-v1">#page-home #o-kompanii .head .t-h2-wide{max-width:30ch}#o-kompanii .head{grid-template-columns:minmax(0,1.55fr) minmax(0,.75fr)}#princzipy .story-no{display:none}</style>
-<style id="mega-v1">
-.hdr2 .dd-mega{display:grid!important;grid-template-columns:repeat(3,minmax(190px,1fr));gap:4px 18px;min-width:660px;padding:16px}
-.hdr2 .dd-mega .mm-col{display:flex;flex-direction:column}
-.hdr2 .dd-mega .mm-h{font-weight:700!important;color:var(--crimson)!important;font-size:15px!important;border-bottom:1px solid var(--line);border-radius:12px 12px 0 0!important;margin-bottom:4px}
-.hdr2 .dd-mega .mm-foot{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:4px;margin-top:8px;padding-top:10px;border-top:1px solid var(--line)}
-.hdr2 .dd-mega .mm-foot a{font-size:13.5px!important;padding:8px 12px!important;background:var(--mist);border-radius:999px!important}
-.hdr2 .dd-mega .mm-foot a:hover{background:var(--mist-2)}
-.mnav .mg-sub{display:block;font-size:11.5px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--crimson);margin:14px 0 4px}
-</style>
 <style id="inner-v3">
 /* ===== inner-v3: ритм, разнообразие секций, аккуратный первый экран ===== */
 main.pg2{--maxw:1200px}
@@ -1291,6 +1220,78 @@ main.pg2 .dark .head>.t-lead,main.pg2 .dark .t-lead{color:rgba(255,255,255,.74)!
 main.pg2 .phero .arch{isolation:isolate;-webkit-mask-image:-webkit-radial-gradient(white,black);background:transparent!important}
 
 </style>
+<style id="hdr-v2">
+.hdr.hdr2{background:transparent!important;box-shadow:none!important;border:0!important;padding-top:12px;-webkit-backdrop-filter:none!important;backdrop-filter:none!important}
+.hdr2 .h2-card{display:grid;grid-template-columns:auto minmax(0,1fr) auto;align-items:stretch;gap:clamp(12px,1.6vw,26px);background:#fff;border-radius:26px;box-shadow:0 14px 40px -24px rgba(13,43,58,.4),0 1px 3px rgba(13,43,58,.05);padding:10px clamp(12px,1.4vw,20px) 10px 10px;transition:padding .35s var(--ease),border-radius .35s}
+.hdr2 .h2-logo{display:flex;align-items:center;gap:12px;padding:6px clamp(8px,1vw,16px);border:0;box-shadow:none;background:none}
+.hdr2 .h2-logo .brand-mark{width:clamp(40px,3.6vw,54px);height:auto}
+.hdr2 .h2-logo .brand-word{width:clamp(96px,8.4vw,128px);height:auto;display:block}
+.hdr2 .h2-logo .brand-sub{display:block;font-size:11.5px;color:var(--muted);margin-top:3px;white-space:nowrap}
+.hdr2 .h2-main{display:flex;flex-direction:column;justify-content:center;gap:8px;min-width:0}
+.hdr2 .h2-top{display:flex;align-items:center;gap:clamp(8px,1vw,16px);flex-wrap:nowrap;overflow:hidden;max-height:70px;transition:max-height .35s var(--ease),opacity .3s}
+.hdr2 .h2-info{display:flex;align-items:center;gap:10px;font-size:13.5px;line-height:1.3;color:var(--ink);white-space:nowrap}
+.hdr2 .h2-ic,.hdr2 .h2-round{flex:0 0 auto;width:42px;height:42px;border-radius:50%;background:var(--mist);display:grid;place-items:center;color:var(--crimson);transition:background .3s,color .3s}
+.hdr2 svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+.hdr2 svg.fill{fill:currentColor;stroke:none}
+.hdr2 .h2-round{color:var(--ink)}
+.hdr2 .h2-round:hover{background:var(--ink);color:#fff}
+.hdr2 .h2-eye{display:inline-flex;align-items:center;gap:8px;height:42px;padding:0 16px 0 12px;border:0;border-radius:999px;background:var(--mist);color:var(--ink);font:inherit;font-size:13.5px;cursor:pointer;white-space:nowrap;margin-left:auto;transition:background .3s}
+.hdr2 .h2-eye svg{width:26px;height:26px;color:var(--ink)}
+.hdr2 .h2-eye:hover,.hdr2 .h2-eye[aria-pressed="true"]{background:var(--mist-2)}
+.hdr2 .h2-eye[aria-pressed="true"] span::after{content:" ✓";color:var(--crimson)}
+.hdr2 .h2-bot{display:flex;align-items:center;gap:16px;min-width:0}
+.hdr2 .nav{margin:0;gap:4px;flex-wrap:nowrap}
+.hdr2 .nav>a,.hdr2 .nav .dd>a{display:inline-flex;align-items:center;gap:6px;padding:10px 14px;border-radius:999px;font-size:15px;font-weight:500;color:var(--ink);transition:background .3s,color .3s,box-shadow .3s}
+.hdr2 .nav>a::after,.hdr2 .nav .dd>a::after{display:none!important}
+.hdr2 .nav>a:hover,.hdr2 .nav .dd>a:hover{background:var(--mist)}
+.hdr2 .nav>a.is-on,.hdr2 .nav .dd>a.is-on{background:var(--bay-2);color:#fff;font-weight:700;box-shadow:0 10px 22px -12px rgba(46,120,150,.9)}
+.hdr2 .nav .chev{width:11px;height:11px;stroke-width:1.8}
+.hdr2 .dd-menu{top:calc(100% + 6px)}
+.hdr2 .h2-side{display:flex;flex-direction:column;align-items:flex-end;justify-content:center;gap:8px}
+.hdr2 .h2-cta{display:inline-flex;align-items:center;justify-content:center;height:52px;padding:0 30px;border-radius:999px;background:linear-gradient(180deg,var(--crimson-2),var(--crimson));color:#fff;font-weight:700;font-size:15px;white-space:nowrap;box-shadow:0 14px 30px -14px rgba(182,16,58,.75);transition:transform .3s var(--ease),box-shadow .3s}
+.hdr2 .h2-cta:hover{transform:translateY(-2px)}
+.hdr2 .h2-tel{font-weight:800;font-size:clamp(16px,1.3vw,19px);color:var(--ink);white-space:nowrap;letter-spacing:.01em;padding-right:4px}
+.hdr2 .burger{align-self:center}
+.hdr.hdr2.is-scrolled .h2-top{max-height:0;opacity:0}
+.hdr.hdr2.is-scrolled .h2-card{padding-block:6px}
+.hdr.hdr2.is-scrolled .h2-side .h2-cta{height:44px}
+@media (max-width:1400px){.hdr2 .h2-eye span{display:none}.hdr2 .h2-eye{padding:0 10px}}
+@media (max-width:1280px){.hdr2 .h2-info:nth-of-type(2){display:none}.hdr2 .nav>a,.hdr2 .nav .dd>a{padding:9px 13px;font-size:14.5px}}
+@media (max-width:1180px){.hdr2 .h2-eye span{display:none}.hdr2 .h2-eye{padding:0 12px}.hdr2 .h2-logo .brand-sub{display:none}.hdr2 .nav>a,.hdr2 .nav .dd>a{padding:8px 10px;font-size:14px}.hdr2 .h2-tel{font-size:15px}}
+@media (min-width:981px){.hdr2 .burger{display:none}}
+@media (max-width:980px){
+ .hdr2 .h2-card{grid-template-columns:auto 1fr auto;border-radius:20px;align-items:center;padding:8px 10px}
+ .hdr2 .h2-main{display:none}
+ .hdr2 .h2-side{justify-self:end}
+ .hdr2 .h2-top,.hdr2 .nav{display:none}
+ .hdr2 .h2-main{align-items:flex-end}
+ .hdr2 .h2-side .h2-cta{display:none}
+ .hdr2 .h2-bot{justify-content:flex-end}
+ .hdr2 .h2-logo{border:0;padding:4px 6px;background:none}
+}
+@media (max-width:480px){.hdr2 .h2-tel{font-size:14px}}
+/* под новую высоту шапки */
+@media (min-width:981px){.hv{padding-top:clamp(190px,22vh,220px)!important}.hv-media{top:0!important}.phero{padding-top:clamp(200px,24vh,240px)!important}}
+@media (max-width:980px){.hv{padding-top:96px!important}.phero{padding-top:110px!important}}
+/* версия для слабовидящих */
+html.a11y{font-size:118%}
+html.a11y body{--muted:#1E2F37;--text:#06161D;--line:rgba(13,43,58,.35);letter-spacing:.01em}
+html.a11y body a:not(.btn):not(.h2-cta):not(.pill):not(.way):not(.duo-p){text-decoration:underline;text-underline-offset:3px}
+html.a11y canvas.rb,html.a11y .hero-ribbon{display:none!important}
+html.a11y *{animation:none!important;transition:none!important}
+html.a11y .hv-media::after{background:linear-gradient(90deg,var(--mist) 0%,var(--mist) 40%,rgba(237,242,243,.6) 70%)!important}
+</style>
+<style id="final-v1">#page-home #o-kompanii .head .t-h2-wide{max-width:30ch}#o-kompanii .head{grid-template-columns:minmax(0,1.55fr) minmax(0,.75fr)}#princzipy .story-no{display:none}</style>
+<style id="mega-v1">
+.hdr2 .dd-mega{display:grid!important;grid-template-columns:repeat(3,minmax(190px,1fr));gap:4px 18px;min-width:660px;padding:16px}
+.hdr2 .dd-mega .mm-col{display:flex;flex-direction:column}
+.hdr2 .dd-mega .mm-h{font-weight:700!important;color:var(--crimson)!important;font-size:15px!important;border-bottom:1px solid var(--line);border-radius:12px 12px 0 0!important;margin-bottom:4px}
+.hdr2 .dd-mega .mm-foot{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:4px;margin-top:8px;padding-top:10px;border-top:1px solid var(--line)}
+.hdr2 .dd-mega .mm-foot a{font-size:13.5px!important;padding:8px 12px!important;background:var(--mist);border-radius:999px!important}
+.hdr2 .dd-mega .mm-foot a:hover{background:var(--mist-2)}
+.mnav .mg-sub{display:block;font-size:11.5px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--crimson);margin:14px 0 4px}
+</style>
+<style id="nav2-css">.hdr2 .dd-mega{grid-template-columns:repeat(3,minmax(190px,1fr))!important;min-width:680px}.hdr2 .nav{gap:0}@media (max-width:1520px){.hdr2 .nav>a,.hdr2 .nav .dd>a{padding:9px 9px!important;font-size:14.5px!important;gap:4px!important}}@media (max-width:1300px){.hdr2 .nav>a,.hdr2 .nav .dd>a{padding:8px 6px!important;font-size:13.5px!important}.hdr2 .h2-info{display:none!important}}</style>
 </head>
 <body>
 <div class="pre" id="pre" role="status" aria-label="Загрузка сайта ОРТОС">
@@ -1322,13 +1323,12 @@ main.pg2 .phero .arch{isolation:isolate;-webkit-mask-image:-webkit-radial-gradie
       </div>
       <div class="h2-bot">
         <nav class="nav" aria-label="Основная навигация">
-      <a href="../../o-centre/index.html" data-nav="about">О центре</a>
+      <div class="dd"><a href="../../protezirovanie/vidy/index.html" data-nav="proth">Виды протезирования<svg class="chev" viewBox="0 0 12 12" aria-hidden="true"><path d="M2 4l4 4 4-4"/></svg></a><div class="dd-menu dd-mega"><div class="mm-col"><a class="mm-h" href="../../protezirovanie/nogi/index.html">Протезы ног</a><a href="../../protezirovanie/protez-stopy/index.html">Протез стопы</a><a href="../../protezirovanie/protez-goleni/index.html">Протез голени</a><a href="../../protezirovanie/protez-bedra/index.html">Протез бедра</a><a href="../../protezirovanie/vychlenenie-bedra/index.html">При вычленении бедра</a></div><div class="mm-col"><a class="mm-h" href="../../protezirovanie/ruki/index.html">Протезы рук</a><a href="../../protezirovanie/protez-kisti/index.html">Протез кисти</a><a href="../../protezirovanie/protez-predplechya/index.html">Протез предплечья</a><a href="../../protezirovanie/protez-plecha/index.html">Протез плеча</a></div><div class="mm-col"><a class="mm-h" href="../../protezirovanie/vidy/index.html">По типу протеза</a><a href="../../protezirovanie/bionicheskie/index.html">Бионические</a><a href="../../protezirovanie/mikroprocessornye/index.html">Микропроцессорные</a><a href="../../protezirovanie/kosmeticheskie/index.html">Косметические</a><a href="../../protezirovanie/tyagovye/index.html">Тяговые</a><a href="../../protezirovanie/sportivnye/index.html">Спортивные</a><a href="../../protezirovanie/dlya-kupaniya/index.html">Для купания</a><a href="../../protezirovanie/detyam/index.html">Детские</a></div><div class="mm-foot"><a href="../../protezirovanie/vidy/index.html">Все виды протезов</a><a href="../../protezirovanie/index.html">Центр протезирования</a></div></div></div>
+      <div class="dd"><a href="../../protezirovanie/index.html" data-nav="usl">Услуги<svg class="chev" viewBox="0 0 12 12" aria-hidden="true"><path d="M2 4l4 4 4-4"/></svg></a><div class="dd-menu"><a href="../../protezirovanie/posle-amputacii/index.html">Протезирование после ампутации</a><a href="../../protezirovanie/reabilitaciya-posle-amputacii/index.html">Реабилитация после ампутации</a><a href="../../protezirovanie/podgotovka-kulti/index.html">Подготовка культи</a><a href="../../protezirovanie/shkola-hodby/index.html">Школа ходьбы</a><a href="../../protezirovanie/remont/index.html">Гильзы, лайнеры, ремонт</a><a href="../../protezirovanie/index.html">Центр протезирования</a></div></div>
+      <div class="dd"><a href="../../protezirovanie/besplatno/index.html" data-nav="free">Протез бесплатно<svg class="chev" viewBox="0 0 12 12" aria-hidden="true"><path d="M2 4l4 4 4-4"/></svg></a><div class="dd-menu"><a href="../../protezirovanie/besplatno/index.html">Как получить протез бесплатно</a><a href="../../protezirovanie/sertifikat/index.html">Электронный сертификат</a><a href="../../protezirovanie/svo/index.html">Протезирование участников СВО</a><a href="../../protezirovanie/ceny/index.html">Цены на протезы</a></div></div>
       <div class="dd"><a href="https://rc-ortos.ru/" target="_blank" rel="noopener">Реабилитация<svg class="chev" viewBox="0 0 12 12" aria-hidden="true"><path d="M2 4l4 4 4-4"/></svg></a>
         <div class="dd-menu"><a href="https://rc-ortos.ru/uslugi/reabilitacziya-posle-insulta/" target="_blank" rel="noopener">После инсульта ↗</a><a href="https://rc-ortos.ru/uslugi/reabilitacziya-posle-chmt/" target="_blank" rel="noopener">После черепно-мозговой травмы ↗</a><a href="https://rc-ortos.ru/uslugi/kompleksnaya-reabilitacziya-posle-trav/" target="_blank" rel="noopener">После травмы позвоночника ↗</a><a href="https://rc-ortos.ru/uslugi/reabilitacziya-posle-endoprotezirovan/" target="_blank" rel="noopener">После эндопротезирования ↗</a><a href="https://rc-ortos.ru/uslugi/reabilitacziya-posle-amputaczii-i-prote/" target="_blank" rel="noopener">После ампутации ↗</a><a href="https://rc-ortos.ru/uslugi/" target="_blank" rel="noopener">Все программы на rc-ortos.ru ↗</a></div></div>
-      <div class="dd"><a href="../../protezirovanie/index.html" data-nav="proth">Протезирование<svg class="chev" viewBox="0 0 12 12" aria-hidden="true"><path d="M2 4l4 4 4-4"/></svg></a>
-        <div class="dd-menu dd-mega"><div class="mm-col"><a class="mm-h" href="../../protezirovanie/nogi/index.html">Протезы ног</a><a href="../../protezirovanie/protez-stopy/index.html">Протез стопы</a><a href="../../protezirovanie/protez-goleni/index.html">Протез голени</a><a href="../../protezirovanie/protez-bedra/index.html">Протез бедра</a></div><div class="mm-col"><a class="mm-h" href="../../protezirovanie/ruki/index.html">Протезы рук</a><a href="../../protezirovanie/protez-kisti/index.html">Протез кисти</a><a href="../../protezirovanie/protez-predplechya/index.html">Протез предплечья</a><a href="../../protezirovanie/protez-plecha/index.html">Протез плеча</a></div><div class="mm-col"><a class="mm-h" href="../../protezirovanie/vidy/index.html">Виды протезов</a><a href="../../protezirovanie/bionicheskie/index.html">Бионические</a><a href="../../protezirovanie/mikroprocessornye/index.html">Микропроцессорные</a><a href="../../protezirovanie/kosmeticheskie/index.html">Косметические</a><a href="../../protezirovanie/dlya-kupaniya/index.html">Для купания</a><a href="../../protezirovanie/detyam/index.html">Детям</a></div><div class="mm-foot"><a href="../../protezirovanie/index.html">Центр протезирования</a><a href="../../protezirovanie/posle-amputacii/index.html">После ампутации</a><a href="../../protezirovanie/besplatno/index.html">Как получить бесплатно</a><a href="../../protezirovanie/ceny/index.html">Цены</a><a href="../../protezirovanie/sertifikat/index.html">Электронный сертификат</a><a href="../../protezirovanie/svo/index.html">Участникам СВО</a><a href="../../protezirovanie/goroda/index.html">Из других городов</a><a href="../../stati/index.html">Статьи</a></div></div></div>
-      <div class="dd"><a href="../../patsientam/istorii/index.html" data-nav="pat">Пациентам<svg class="chev" viewBox="0 0 12 12" aria-hidden="true"><path d="M2 4l4 4 4-4"/></svg></a>
-        <div class="dd-menu"><a href="../../patsientam/istorii/index.html">Истории пациентов</a><a href="../../patsientam/stoimost/index.html">Стоимость и оплата</a><a href="../../patsientam/voprosy/index.html">Вопросы и ответы</a><a href="../../patsientam/territoriya/index.html">Территория и палаты</a><a href="../../patsientam/kak-dobratsya/index.html">Как добраться</a></div></div>
+      <div class="dd"><a href="../../o-centre/index.html" data-nav="about">О центре<svg class="chev" viewBox="0 0 12 12" aria-hidden="true"><path d="M2 4l4 4 4-4"/></svg></a><div class="dd-menu"><a href="../../o-centre/index.html">О центре</a><a href="../../reabilitaciya/index.html">Реабилитационный центр</a><a href="../../patsientam/istorii/index.html">Истории пациентов</a><a href="../../patsientam/territoriya/index.html">Территория и палаты</a><a href="../../patsientam/stoimost/index.html">Стоимость курса</a><a href="../../patsientam/voprosy/index.html">Вопросы и ответы</a><a href="../../patsientam/kak-dobratsya/index.html">Как добраться</a></div></div>
       <a href="../../kontakty/index.html" data-nav="kon">Контакты</a>
     </nav>
       </div>
@@ -1341,10 +1341,11 @@ main.pg2 .phero .arch{isolation:isolate;-webkit-mask-image:-webkit-radial-gradie
   </div></div></header>
 <nav class="mnav" id="mnav" aria-label="Мобильное меню">
   <a href="../../index.html">Главная</a>
-  <a href="../../o-centre/index.html" data-nav="about">О центре</a>
+  <details class="mg"><summary>Виды протезирования</summary><div><span class="mg-sub">Протезы ног</span><a href="../../protezirovanie/nogi/index.html">Все: протезы ног</a><a href="../../protezirovanie/protez-stopy/index.html">Протез стопы</a><a href="../../protezirovanie/protez-goleni/index.html">Протез голени</a><a href="../../protezirovanie/protez-bedra/index.html">Протез бедра</a><a href="../../protezirovanie/vychlenenie-bedra/index.html">При вычленении бедра</a><span class="mg-sub">Протезы рук</span><a href="../../protezirovanie/ruki/index.html">Все: протезы рук</a><a href="../../protezirovanie/protez-kisti/index.html">Протез кисти</a><a href="../../protezirovanie/protez-predplechya/index.html">Протез предплечья</a><a href="../../protezirovanie/protez-plecha/index.html">Протез плеча</a><span class="mg-sub">По типу протеза</span><a href="../../protezirovanie/vidy/index.html">Все: по типу протеза</a><a href="../../protezirovanie/bionicheskie/index.html">Бионические</a><a href="../../protezirovanie/mikroprocessornye/index.html">Микропроцессорные</a><a href="../../protezirovanie/kosmeticheskie/index.html">Косметические</a><a href="../../protezirovanie/tyagovye/index.html">Тяговые</a><a href="../../protezirovanie/sportivnye/index.html">Спортивные</a><a href="../../protezirovanie/dlya-kupaniya/index.html">Для купания</a><a href="../../protezirovanie/detyam/index.html">Детские</a></div></details>
+  <details class="mg"><summary>Услуги</summary><div><a href="../../protezirovanie/posle-amputacii/index.html">Протезирование после ампутации</a><a href="../../protezirovanie/reabilitaciya-posle-amputacii/index.html">Реабилитация после ампутации</a><a href="../../protezirovanie/podgotovka-kulti/index.html">Подготовка культи</a><a href="../../protezirovanie/shkola-hodby/index.html">Школа ходьбы</a><a href="../../protezirovanie/remont/index.html">Гильзы, лайнеры, ремонт</a><a href="../../protezirovanie/index.html">Центр протезирования</a></div></details>
+  <details class="mg"><summary>Протез бесплатно</summary><div><a href="../../protezirovanie/besplatno/index.html">Как получить протез бесплатно</a><a href="../../protezirovanie/sertifikat/index.html">Электронный сертификат</a><a href="../../protezirovanie/svo/index.html">Протезирование участников СВО</a><a href="../../protezirovanie/ceny/index.html">Цены на протезы</a></div></details>
   <details class="mg"><summary>Реабилитация<svg class="chev" viewBox="0 0 12 12" aria-hidden="true"><path d="M2 4l4 4 4-4"/></svg></summary><div><a href="https://rc-ortos.ru/" target="_blank" rel="noopener">Сайт центра реабилитации ↗</a><a href="https://rc-ortos.ru/uslugi/reabilitacziya-posle-insulta/" target="_blank" rel="noopener">После инсульта ↗</a><a href="https://rc-ortos.ru/uslugi/reabilitacziya-posle-chmt/" target="_blank" rel="noopener">После черепно-мозговой травмы ↗</a><a href="https://rc-ortos.ru/uslugi/kompleksnaya-reabilitacziya-posle-trav/" target="_blank" rel="noopener">После травмы позвоночника ↗</a><a href="https://rc-ortos.ru/uslugi/reabilitacziya-posle-endoprotezirovan/" target="_blank" rel="noopener">После эндопротезирования ↗</a><a href="https://rc-ortos.ru/uslugi/reabilitacziya-posle-amputaczii-i-prote/" target="_blank" rel="noopener">После ампутации ↗</a></div></details>
-  <details class="mg"><summary>Протезирование<svg class="chev" viewBox="0 0 12 12" aria-hidden="true"><path d="M2 4l4 4 4-4"/></svg></summary><div><a href="../../protezirovanie/index.html">Центр протезирования</a><span class="mg-sub">Протезы ног</span><a href="../../protezirovanie/nogi/index.html">Все протезы ног</a><a href="../../protezirovanie/protez-stopy/index.html">Протез стопы</a><a href="../../protezirovanie/protez-goleni/index.html">Протез голени</a><a href="../../protezirovanie/protez-bedra/index.html">Протез бедра</a><span class="mg-sub">Протезы рук</span><a href="../../protezirovanie/ruki/index.html">Все протезы рук</a><a href="../../protezirovanie/protez-kisti/index.html">Протез кисти</a><a href="../../protezirovanie/protez-predplechya/index.html">Протез предплечья</a><a href="../../protezirovanie/protez-plecha/index.html">Протез плеча</a><span class="mg-sub">Виды протезов</span><a href="../../protezirovanie/vidy/index.html">Все виды</a><a href="../../protezirovanie/bionicheskie/index.html">Бионические</a><a href="../../protezirovanie/mikroprocessornye/index.html">Микропроцессорные</a><a href="../../protezirovanie/kosmeticheskie/index.html">Косметические</a><a href="../../protezirovanie/detyam/index.html">Детям</a><span class="mg-sub">Полезное</span><a href="../../protezirovanie/posle-amputacii/index.html">После ампутации</a><a href="../../protezirovanie/besplatno/index.html">Как получить бесплатно</a><a href="../../protezirovanie/ceny/index.html">Цены</a><a href="../../protezirovanie/sertifikat/index.html">Электронный сертификат</a><a href="../../protezirovanie/svo/index.html">Участникам СВО</a><a href="../../protezirovanie/goroda/index.html">Из других городов</a><a href="../../stati/index.html">Статьи</a></div></details>
-  <details class="mg"><summary>Пациентам<svg class="chev" viewBox="0 0 12 12" aria-hidden="true"><path d="M2 4l4 4 4-4"/></svg></summary><div><a href="../../patsientam/istorii/index.html">Истории пациентов</a><a href="../../patsientam/stoimost/index.html">Стоимость и оплата</a><a href="../../patsientam/voprosy/index.html">Вопросы и ответы</a><a href="../../patsientam/territoriya/index.html">Территория и палаты</a><a href="../../patsientam/kak-dobratsya/index.html">Как добраться</a></div></details>
+  <details class="mg"><summary>О центре</summary><div><a href="../../o-centre/index.html">О центре</a><a href="../../reabilitaciya/index.html">Реабилитационный центр</a><a href="../../patsientam/istorii/index.html">Истории пациентов</a><a href="../../patsientam/territoriya/index.html">Территория и палаты</a><a href="../../patsientam/stoimost/index.html">Стоимость курса</a><a href="../../patsientam/voprosy/index.html">Вопросы и ответы</a><a href="../../patsientam/kak-dobratsya/index.html">Как добраться</a></div></details>
   <a href="../../kontakty/index.html" data-nav="kon">Контакты</a>
   <a class="mnav-tel" href="tel:88002012126">8 800 201-21-26</a>
   <a class="btn btn-primary" href="../../kontakty/index.html#nachalo" data-form>Отправить выписку врачу</a>
