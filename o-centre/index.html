@@ -1201,6 +1201,88 @@ html.a11y .hv-media::after{background:linear-gradient(90deg,var(--mist) 0%,var(-
 .hdr2 .dd-mega .mm-foot a:hover{background:var(--mist-2)}
 .mnav .mg-sub{display:block;font-size:11.5px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--crimson);margin:14px 0 4px}
 </style>
+<style id="inner-v3">
+/* ===== inner-v3: ритм, разнообразие секций, аккуратный первый экран ===== */
+main.pg2{--maxw:1200px}
+main.pg2>.sec{padding-block:clamp(48px,5.6vw,92px)}
+main.pg2>.sec[style*="padding-top:0"]{padding-top:clamp(48px,5.6vw,92px)!important}
+main.pg2>.sec+.sec.v-band,main.pg2>.sec+.sec.v-dark{margin-top:8px}
+main.pg2 .t-h2{font-size:clamp(28px,2.7vw,40px);max-width:22ch}
+main.pg2 .prose{font-size:17px;line-height:1.62}
+main.pg2 .prose p,main.pg2 .prose li{max-width:66ch}
+
+/* первый экран */
+main.pg2 .phero{padding-top:clamp(120px,10vw,150px);padding-bottom:clamp(90px,8vw,130px)}
+main.pg2 .phero .phero-grid{grid-template-columns:minmax(0,1.3fr) minmax(0,.8fr);gap:clamp(28px,4vw,64px);align-items:center}
+main.pg2 .phero .hero-copy{max-width:none}
+main.pg2 .phero .t-display{font-size:clamp(38px,3.7vw,56px);line-height:1.06;max-width:17ch;text-wrap:balance}
+main.pg2 .phero .t-lead{font-size:17px;max-width:56ch;margin-top:18px}
+main.pg2 .phero .arch{max-height:470px;aspect-ratio:4/4.6;width:100%}
+main.pg2 .phero .arch img{width:100%;height:100%;object-fit:cover}
+main.pg2 .phero .facts{position:relative;z-index:4}
+main.pg2 .phero .facts>div{background:rgba(255,255,255,.92)}
+main.pg2 .rb-ph{bottom:-10px;height:clamp(110px,9vw,150px);left:35%;width:65%}
+main.pg2 .ph-wave{height:clamp(60px,6vw,100px)}
+
+/* вариант 1: текст без карточки, пункты с галочками */
+main.pg2 .v-plain .pgrid{border-top:1px solid rgba(13,43,58,.12);padding-top:clamp(28px,3vw,40px)}
+main.pg2 .v-plain .pgrid>div:first-child .t-h2{position:sticky;top:120px}
+main.pg2 .v-plain .prose{background:none;box-shadow:none;padding:0}
+main.pg2 .v-plain .prose>p:first-child{font-size:19px;line-height:1.55;color:var(--ink)}
+main.pg2 .v-plain .prose ul{display:grid;gap:12px;margin:18px 0}
+main.pg2 .v-plain .prose li{padding-left:40px;position:relative}
+main.pg2 .v-plain .prose li::before{width:24px!important;height:24px!important;top:.1em!important;left:0;border-radius:50%;background:rgba(182,16,58,.1) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23B6103A' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M6 12.5l4 4 8-9'/%3E%3C/svg%3E") center/15px no-repeat!important;box-shadow:none!important}
+
+/* вариант 2: белая полоса, заголовок сверху, пункты плитками в две колонки */
+main.pg2 .v-band{background:#fff;margin-inline:calc(var(--gut,24px) - 14px);border-radius:28px;box-shadow:0 30px 70px -50px rgba(13,43,58,.35)}
+main.pg2 .v-band .pgrid{grid-template-columns:1fr!important;gap:22px}
+main.pg2 .v-band .t-h2{max-width:28ch}
+main.pg2 .v-band .prose{background:none;box-shadow:none;padding:0}
+main.pg2 .v-band .prose>p{max-width:74ch}
+main.pg2 .v-band .prose ul{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin:20px 0}
+main.pg2 .v-band .prose li{max-width:none;background:var(--mist);border-radius:18px;padding:18px 20px 18px 54px;position:relative;font-size:15.5px;line-height:1.55}
+main.pg2 .v-band .prose li::before{left:20px!important;top:20px!important;width:20px!important;height:20px!important;border-radius:6px!important;background:var(--crimson) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23fff' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M6 12.5l4 4 8-9'/%3E%3C/svg%3E") center/13px no-repeat!important;box-shadow:none!important}
+
+/* вариант 3: тёмная полоса */
+main.pg2 .v-dark{background:linear-gradient(160deg,#123447,#0D2B3A 60%,#0a2230);color:#fff;margin-inline:calc(var(--gut,24px) - 14px);border-radius:28px;position:relative;overflow:hidden}
+main.pg2 .v-dark .t-h2{color:#fff}
+main.pg2 .v-dark .t-h2 .ul{color:#ff8aa5}
+main.pg2 .v-dark .prose{background:rgba(255,255,255,.06);box-shadow:none;border:1px solid rgba(255,255,255,.1);color:rgba(255,255,255,.86)}
+main.pg2 .v-dark .prose b,main.pg2 .v-dark .prose strong{color:#fff}
+main.pg2 .v-dark .prose li::before{background:#ff5c82!important;box-shadow:0 0 0 4px rgba(255,92,130,.18)!important}
+main.pg2 .v-dark .prose a{color:#ff9db4}
+
+/* карточки направлений: на светлой полосе после белой — без тени, с рамкой */
+main.pg2 .v-tint .way{background:rgba(255,255,255,.55);box-shadow:none;border:1px solid rgba(13,43,58,.1)}
+main.pg2 .v-tint a.way:hover{background:#fff;box-shadow:var(--card-sh)}
+
+/* этапы — линия с номерами */
+main.pg2 .pstep li{background:none;box-shadow:none;border-top:2px solid rgba(182,16,58,.25);border-radius:0;padding:20px 6px 6px 0}
+main.pg2 .pstep li:first-child{border-top-color:var(--crimson)}
+
+/* статьи */
+main.pg2 .art{background:#fff;border-radius:28px;padding:clamp(26px,4vw,64px);box-shadow:0 30px 70px -50px rgba(13,43,58,.35)}
+
+@media (max-width:980px){
+ main.pg2 .phero{padding-top:110px}
+ main.pg2 .phero .phero-grid{grid-template-columns:1fr}
+ main.pg2 .phero .arch{max-height:340px;aspect-ratio:16/11}
+ main.pg2 .phero .t-display{max-width:none}
+}
+@media (max-width:760px){
+ main.pg2>.sec,main.pg2>.sec[style*="padding-top:0"]{padding-block:44px!important}
+ main.pg2 .v-band,main.pg2 .v-dark{margin-inline:10px;border-radius:22px;padding-inline:4px}
+ main.pg2 .v-band .prose ul{grid-template-columns:1fr}
+ main.pg2 .v-plain .pgrid>div:first-child .t-h2{position:static}
+ main.pg2 .prose{font-size:16px}
+ main.pg2 .v-plain .prose>p:first-child{font-size:17px}
+ main.pg2 .rb-ph{left:0;width:100%;height:90px}
+ main.pg2 .phero{padding-bottom:110px}
+}
+@media (max-width:400px){main.pg2 .phero .facts{grid-template-columns:1fr 1fr!important}main.pg2 .phero .facts b{font-size:18px}main.pg2 .phero .facts span{font-size:12.5px}}
+main.pg2 .dark .head>.t-lead,main.pg2 .dark .t-lead{color:rgba(255,255,255,.74)!important}
+
+</style>
 </head>
 <body>
 <div class="pre" id="pre" role="status" aria-label="Загрузка сайта ОРТОС">
@@ -1275,7 +1357,7 @@ html.a11y .hv-media::after{background:linear-gradient(90deg,var(--mist) 0%,var(-
   <div class="facts"><div><b>18 000+</b><span>пациентов прошли курс</span></div><div><b>Два направления</b><span>реабилитация и протезирование</span></div><div><b>Одно здание</b><span>стационар, мастерская, зал ходьбы</span></div><div><b>Вся Россия</b><span>встречаем в аэропорту и на вокзале</span></div></div>
 </div><svg class="ph-wave" viewBox="0 0 1440 140" preserveAspectRatio="none" aria-hidden="true"><path d="M0 110 C 420 150 920 140 1440 60 V140 H0z"/></svg><canvas class="rb rb-ph" aria-hidden="true" data-c="crimson" data-y0=".98" data-y1=".2" data-curve=".05" data-waves="1" data-band=".22" data-lines="40" data-alpha=".9" data-twist="1.7" data-fade="left" data-w="1.15"></canvas></section>
 
-<section class="sec" style="padding-top:0"><div class="wrap"><div class="pgrid"><div><h2 class="t-h2">Центр, где лечение и протез делает <em class="ul">одна команда</em></h2></div><div class="prose"><p>ОРТОС работает с 1995 года. За это время курс прошли больше 18 000 пациентов — после инсульта, травм, операций и ампутаций.</p><p>У центра два направления. Первое — стационар восстановительного лечения: человек заново учится двигаться, говорить и обслуживать себя. Второе — протезное производство: мы изготавливаем протезы рук и ног и учим ими пользоваться.</p><p>Оба направления находятся в одном здании на берегу Бердского залива. Врач, протезная мастерская и зал ходьбы — на расстоянии лифта друг от друга, поэтому человеку после ампутации не нужно ездить между городами: подготовку культи, изготовление протеза и обучение ходьбе он проходит за одно поступление.</p></div></div></div></section>
+<section class="sec v-plain" style="padding-top:0"><div class="wrap"><div class="pgrid"><div><h2 class="t-h2">Центр, где лечение и протез делает <em class="ul">одна команда</em></h2></div><div class="prose"><p>ОРТОС работает с 1995 года. За это время курс прошли больше 18 000 пациентов — после инсульта, травм, операций и ампутаций.</p><p>У центра два направления. Первое — стационар восстановительного лечения: человек заново учится двигаться, говорить и обслуживать себя. Второе — протезное производство: мы изготавливаем протезы рук и ног и учим ими пользоваться.</p><p>Оба направления находятся в одном здании на берегу Бердского залива. Врач, протезная мастерская и зал ходьбы — на расстоянии лифта друг от друга, поэтому человеку после ампутации не нужно ездить между городами: подготовку культи, изготовление протеза и обучение ходьбе он проходит за одно поступление.</p></div></div></div></section>
 <section class="sec" style="padding-top:0"><div class="wrap"><div class="head"><div><h2 class="t-h2">Два направления <em class="ul">под одной крышей</em></h2></div><p class="t-lead">Каждое можно пройти отдельно. Часто нужны оба — тогда их проходят за одну поездку.</p></div><div class="ways w2"><a class="way" href="https://rc-ortos.ru/" target="_blank" rel="noopener"><span class="ki ki-l"><svg viewBox="0 0 48 48" data-i="pulse" aria-hidden="true"><circle class="b" cx="24" cy="24" r="21"/><path class="c an-beat" d="M24 40S8 30.5 8 19.500a8.5 8.5 0 0 1 16-4 8.5 8.5 0 0 1 16 4C40 30.5 24 40 24 40z"/><path class="wsc an-dash" d="M12 23.500h7l3-6.5 4.5 11 3-4.500H36"/></svg></span><span class="k">Стационар восстановительного лечения</span><h3>Реабилитация</h3><p>После инсульта, черепно-мозговой и спинальной травмы, операций, эндопротезирования и ампутации. Курс 14–28 дней, 4–6 часов занятий каждый день.</p><span class="more">Сайт центра реабилитации ↗</span></a><a class="way" href="../protezirovanie/index.html"><span class="ki ki-l"><svg viewBox="0 0 48 48" data-i="man" aria-hidden="true"><ellipse class="b" cx="25" cy="43" rx="18" ry="3.5"/><path class="a" d="M12 3h18.500l-2.3 19a7 7 0 0 1-13.9 0z"/><rect class="d" x="19" y="27" width="5" height="11" rx="1.5"/><circle class="c an-beat" cx="21.5" cy="27" r="3.6"/><path class="c" d="M17 37h9.500c6.5 0 12.5 2 14.5 6H17a3 3 0 0 1 0-6z"/></svg></span><span class="k">Собственное производство</span><h3>Протезирование</h3><p>Протезы стопы, голени, бедра, кисти, предплечья и плеча. От слепка до школы ходьбы — 10–14 дней, дети с 3 лет.</p><span class="more">Подробнее →</span></a></div></div></section>
 <section class="sec" id="korotko" style="padding-top:0">
   <div class="wrap">
@@ -1287,14 +1369,14 @@ html.a11y .hv-media::after{background:linear-gradient(90deg,var(--mist) 0%,var(-
       <div><dt>Что это</dt><dd>Реабилитационный центр и протезное производство ОРТОС: стационар восстановительного лечения, протезная мастерская и зал ходьбы в одном здании.</dd></div>
       <div><dt>Где</dt><dd>Новосибирская область, Бердск, ул. Морская, 3/2 — берег Бердского залива, около часа от аэропорта Толмачёво.</dd></div>
       <div><dt>Кому помогаем</dt><dd>Взрослым после инсульта, черепно-мозговой и спинальной травмы, операций и эндопротезирования; людям после ампутации, включая детей с 3 лет.</dd></div>
-      <div><dt>Откуда приезжают</dt><dd>Из всех регионов Сибирского федерального округа и из других регионов России. Встречаем, перевозим лежачих пациентов, размещаем сопровождающего.</dd></div>
+      <div><dt>Откуда приезжают</dt><dd>Из всех регионов России. Встречаем, перевозим лежачих пациентов, размещаем сопровождающего.</dd></div>
       <div><dt>Чем отличаемся</dt><dd>Протез изготавливают и учат на нём ходить за одно поступление, 10–14 дней. На реабилитации — 4–6 часов занятий каждый день.</dd></div>
       <div><dt>Как попасть</dt><dd>Без квоты и группы инвалидности, заезд обычно через 3–7 дней. Пришлите выписку — врач оценит её бесплатно и перезвонит.</dd></div>
     </dl>
   </div>
 </section>
 <section class="sec" style="padding-top:0"><div class="wrap"><div class="head"><div><h2 class="t-h2">Всё, что нужно, — <em class="ul">в одном здании</em></h2></div><p class="t-lead">Пациенту не приходится ездить между учреждениями.</p></div><div class="ways"><div class="way"><span class="k">Лечение</span><h3>Стационар</h3><p>Палаты, круглосуточный сестринский пост, врачи и инструкторы.</p></div><div class="way"><span class="k">Производство</span><h3>Протезная мастерская</h3><p>Изготовление гильз, сборка и настройка протезов, собственный склад комплектующих.</p></div><div class="way"><span class="k">Обучение</span><h3>Зал ходьбы</h3><p>Брусья, дорожка, лестница и препятствия — здесь учат ходить на протезе.</p></div></div></div></section>
-<section class="sec" style="padding-top:0"><div class="wrap"><div class="pgrid"><div><h2 class="t-h2">Лицензия и <em class="ul">контакты</em></h2></div><div class="prose"><p>Медицинская деятельность ведётся по лицензии <b>Л041-01125-54/00333537</b>.</p><ul><li><b>Адрес:</b> 633011, Новосибирская область, г. Бердск, ул. Морская, 3/2.</li><li><b>Телефон:</b> 8 800 201-21-26, бесплатно по России. Звонки принимаем в будни с 8:00 до 18:00, заявки — круглосуточно.</li><li><b>Почта:</b> info@ortos.ru.</li><li><b>Стационар</b> работает круглосуточно.</li></ul><p>Принимаем пациентов из всех регионов России: встречаем в аэропорту и на вокзале, перевозим лежачих пациентов, размещаем сопровождающего.</p></div></div></div></section>
+<section class="sec v-band" style="padding-top:0"><div class="wrap"><div class="pgrid"><div><h2 class="t-h2">Лицензия и <em class="ul">контакты</em></h2></div><div class="prose"><p>Медицинская деятельность ведётся по лицензии <b>Л041-01125-54/00333537</b>.</p><ul><li><b>Адрес:</b> 633011, Новосибирская область, г. Бердск, ул. Морская, 3/2.</li><li><b>Телефон:</b> 8 800 201-21-26, бесплатно по России. Звонки принимаем в будни с 8:00 до 18:00, заявки — круглосуточно.</li><li><b>Почта:</b> info@ortos.ru.</li><li><b>Стационар</b> работает круглосуточно.</li></ul><p>Принимаем пациентов из всех регионов России: встречаем в аэропорту и на вокзале, перевозим лежачих пациентов, размещаем сопровождающего.</p></div></div></div></section>
 <section class="sec" style="padding-top:0"><div class="wrap faq"><div class="faq-head"><h2 class="t-h2">Коротко о <em class="ul">главном</em></h2><p>Не нашли ответ? Позвоните — ответим или соединим с ортопедом.</p><a class="hero-tel" href="tel:88002012126"><svg class="li" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h3.5l1.5 4.5-2.2 1.4a11 11 0 0 0 6.3 6.3l1.4-2.2L20 15.5V19a1 1 0 0 1-1 1A16 16 0 0 1 4 5a1 1 0 0 1 1-1z"/></svg><span>8 800 201-21-26<small>Бесплатно по России</small></span></a></div><div class="acc">
       <details open><summary>Что такое ОРТОС?<i></i></summary><div>ОРТОС — центр реабилитации и протезирования в Новосибирской области. В одном здании работают стационар восстановительного лечения, протезная мастерская и зал ходьбы.</div></details>
       <details><summary>Где находится центр?<i></i></summary><div>В городе Бердске Новосибирской области, на улице Морской, 3/2, на берегу Бердского залива. От аэропорта Толмачёво — около часа.</div></details>
