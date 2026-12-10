@@ -1295,7 +1295,7 @@ html.a11y .hv-media::after{background:linear-gradient(90deg,var(--mist) 0%,var(-
 .hdr2 .dd-mega .mm-foot a:hover{background:var(--mist-2)}
 .mnav .mg-sub{display:block;font-size:11.5px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--crimson);margin:14px 0 4px}
 </style>
-<style id="nav2-css">.hdr2 .dd-mega{grid-template-columns:repeat(3,minmax(190px,1fr))!important;min-width:680px}.hdr2 .h2-main{min-width:0}.hdr2 .h2-bot{min-width:0;width:100%}.hdr2 .nav{flex:1 1 auto;min-width:0;justify-content:space-between;gap:0!important}.hdr2 .nav>a,.hdr2 .nav .dd>a{padding:8px clamp(5px,.55vw,12px)!important;font-size:clamp(13px,1.02vw,15px)!important;gap:4px!important;white-space:nowrap}.hdr2 .h2-side{padding-left:clamp(16px,1.4vw,24px)}@media (max-width:1560px){.hdr2 .h2-eye span{display:none}.hdr2 .h2-eye{padding:0 10px}}@media (max-width:1300px){.hdr2 .h2-info:nth-of-type(2){display:none}.hdr2 .h2-cta{padding:0 20px;height:46px;font-size:14px}}</style>
+<style id="nav2-css">.hdr2 .dd-mega{grid-template-columns:repeat(3,minmax(190px,1fr))!important;min-width:680px}.hdr2 .h2-main{min-width:0}.hdr2 .h2-bot{min-width:0;width:100%}.hdr2 .nav{flex:1 1 auto;min-width:0;justify-content:space-between;gap:0!important}.hdr2 .nav>a,.hdr2 .nav .dd>a{padding:8px clamp(5px,.55vw,12px)!important;font-size:clamp(13px,1.02vw,15px)!important;gap:4px!important;white-space:nowrap}.hdr2 .h2-side{padding-left:clamp(16px,1.4vw,24px);align-items:stretch!important}.hdr2 .h2-side .h2-cta{width:100%}.hdr2 .h2-tel{padding-right:0!important;text-align:center;display:block}@media (max-width:1560px){.hdr2 .h2-eye span{display:none}.hdr2 .h2-eye{padding:0 10px}}@media (max-width:1300px){.hdr2 .h2-info:nth-of-type(2){display:none}.hdr2 .h2-cta{padding:0 20px;height:46px;font-size:14px}}</style>
 <style id="ctaform-css">
 .cta-band.cta-f{display:grid!important;grid-template-columns:minmax(0,1fr) minmax(0,470px);gap:clamp(24px,4vw,64px);align-items:center}
 .cta-f>.cta-l{position:relative;z-index:2}
@@ -1951,5 +1951,6 @@ html.a11y .hv-media::after{background:linear-gradient(90deg,var(--mist) 0%,var(-
   b.addEventListener('click',function(){set(!document.documentElement.classList.contains('a11y'))});
 })();
 </script>
+<script id="faq-one">document.addEventListener("toggle",function(e){var d=e.target;if(d.tagName!=="DETAILS"||!d.open)return;var p=d.closest(".acc,.faq,.qa");if(!p)return;p.querySelectorAll("details[open]").forEach(function(x){if(x!==d)x.open=false})},true);</script>
 </body>
 </html>
