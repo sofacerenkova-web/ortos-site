@@ -1296,6 +1296,41 @@ html.a11y .hv-media::after{background:linear-gradient(90deg,var(--mist) 0%,var(-
 .mnav .mg-sub{display:block;font-size:11.5px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--crimson);margin:14px 0 4px}
 </style>
 <style id="nav2-css">.hdr2 .dd-mega{grid-template-columns:repeat(3,minmax(190px,1fr))!important;min-width:680px}.hdr2 .h2-main{min-width:0}.hdr2 .h2-bot{min-width:0;width:100%}.hdr2 .nav{flex:1 1 auto;min-width:0;justify-content:space-between;gap:0!important}.hdr2 .nav>a,.hdr2 .nav .dd>a{padding:8px clamp(5px,.55vw,12px)!important;font-size:clamp(13px,1.02vw,15px)!important;gap:4px!important;white-space:nowrap}.hdr2 .h2-side{padding-left:clamp(16px,1.4vw,24px)}@media (max-width:1560px){.hdr2 .h2-eye span{display:none}.hdr2 .h2-eye{padding:0 10px}}@media (max-width:1300px){.hdr2 .h2-info:nth-of-type(2){display:none}.hdr2 .h2-cta{padding:0 20px;height:46px;font-size:14px}}</style>
+<style id="ctaform-css">
+.cta-band.cta-f{display:grid!important;grid-template-columns:minmax(0,1fr) minmax(0,470px);gap:clamp(24px,4vw,64px);align-items:center}
+.cta-f>.cta-l{position:relative;z-index:2}
+.cta-f .cta-l .hero-tel{margin-top:22px}
+.cta-f .cta-l ul{list-style:none;padding:0;margin:20px 0 0;display:grid;gap:10px;font-size:15px;color:var(--ink)}
+.cta-f .cta-l li{display:flex;gap:10px;align-items:flex-start}
+.cta-f .cta-l li::before{content:"";flex:0 0 20px;height:20px;border-radius:50%;margin-top:1px;background:rgba(182,16,58,.1) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23B6103A' stroke-width='2.6' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M6 12.5l4 4 8-9'/%3E%3C/svg%3E") center/13px no-repeat}
+.cta-fc{position:relative;z-index:3;background:rgba(255,255,255,.96);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);border-radius:24px;padding:clamp(22px,2.4vw,32px);box-shadow:0 30px 60px -30px rgba(13,43,58,.45)}
+.cta-fc h3{font-family:var(--serif);font-weight:500;font-size:clamp(21px,1.7vw,25px);margin:0 0 4px;color:var(--ink)}
+.cta-fc>p{margin:0 0 16px;font-size:14px;color:var(--muted)}
+.cta-fc .form{display:grid;gap:12px}
+.cta-fc .row2{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.cta-fc .field label{font-size:13px;margin-bottom:6px}
+.cta-fc .field input,.cta-fc .field textarea,.cta-fc .field select{width:100%;font:inherit;font-size:15.5px;color:var(--text);background:var(--mist);border:1px solid transparent;border-radius:12px;padding:12px 14px}
+.cta-fc .field select{appearance:none;-webkit-appearance:none;background:var(--mist) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%230D2B3A' stroke-width='2' stroke-linecap='round'%3E%3Cpath d='M6 9.5l6 6 6-6'/%3E%3C/svg%3E") right 12px center/16px no-repeat;padding-right:38px}
+.cta-fc .field textarea{min-height:76px;resize:vertical}
+.cta-fc .field input:focus,.cta-fc .field textarea:focus,.cta-fc .field select:focus{outline:none;border-color:var(--crimson);box-shadow:0 0 0 4px rgba(182,16,58,.1)}
+.cta-fc .file{display:flex;align-items:center;gap:10px;font-size:14px;font-weight:600;color:var(--crimson);cursor:pointer;border:1.5px dashed rgba(182,16,58,.35);border-radius:12px;padding:11px 14px}
+.cta-fc .file svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round}
+.cta-fc .file input{position:absolute;width:1px;height:1px;opacity:0}
+.cta-fc .files{font-size:13px;color:var(--muted)}
+.cta-fc .files:empty{display:none}
+.cta-fc .consent{display:flex;gap:10px;font-size:12.5px;line-height:1.45;color:var(--muted)}
+.cta-fc .consent input{margin-top:2px;accent-color:var(--crimson)}
+.cta-fc .consent.err{color:var(--crimson)}
+.cta-fc .btn{width:100%;justify-content:center}
+.cta-fc .form.is-sent{display:none}
+.cta-fc .ok{display:none;text-align:center;padding:20px 0}
+.cta-fc .ok.is-on{display:block}
+.cta-fc .ok-i{width:56px;height:56px;margin:0 auto 12px;border-radius:50%;background:var(--crimson);display:grid;place-items:center}
+.cta-fc .ok-i svg{width:26px;height:26px;fill:none;stroke:#fff;stroke-width:2.4}
+.cta-f .cta-photo{opacity:.55}
+@media (max-width:980px){.cta-band.cta-f{grid-template-columns:1fr}.cta-f .cta-photo{opacity:.25}}
+@media (max-width:520px){.cta-fc .row2{grid-template-columns:1fr}}
+</style>
 </head>
 <body>
 <div class="pre" id="pre" role="status" aria-label="Загрузка сайта ОРТОС">
@@ -1377,7 +1412,7 @@ html.a11y .hv-media::after{background:linear-gradient(90deg,var(--mist) 0%,var(-
       <details><summary>Сколько длится восстановление?<i></i></summary><div>Активная фаза — несколько месяцев, полная адаптация может занять больше.</div></details>
       <details><summary>Можно ли избавиться от фантомных болей?<i></i></summary><div>У большинства их удаётся заметно снизить комплексным подходом.</div></details>
     </div></div></section>
-<section class="sec" style="padding-top:0"><div class="wrap"><div class="cta-band"><div class="cta-photo" aria-hidden="true"><img src="../../assets/img/real-zdanie.webp" alt="" loading="lazy" width="1400" height="933"></div><canvas class="rb rb-cta" aria-hidden="true" data-c="crimson" data-y0="1.02" data-y1="-.04" data-curve=".05" data-waves="1" data-band=".3" data-lines="36" data-alpha=".85" data-twist="1.6" data-fade="both" data-w="1.1"></canvas><div><h2 class="t-h2">Расскажите о ситуации — подскажем, <em class="ul">с чего начать</em></h2><p>Пришлите выписку или позвоните. Ортопед посмотрит документы бесплатно и скажет, что можно сделать и в какие сроки.</p></div><div class="cta-act"><a class="btn btn-primary" href="../../kontakty/index.html#nachalo" data-form>Записаться на консультацию<svg class="li" viewBox="0 0 24 24" aria-hidden="true"><path d="M4.5 12h15M13.5 6l6 6-6 6"/></svg></a><a class="hero-tel" href="tel:88002012126"><svg class="li" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h3.5l1.5 4.5-2.2 1.4a11 11 0 0 0 6.3 6.3l1.4-2.2L20 15.5V19a1 1 0 0 1-1 1A16 16 0 0 1 4 5a1 1 0 0 1 1-1z"/></svg><span>8 800 201-21-26<small>Бесплатно по России, пн–пт 8:00–18:00</small></span></a></div></div><nav class="rel" aria-label="Смежные разделы"><span>Смотрите также</span><a href="../../protezirovanie/posle-amputacii/index.html">После ампутации</a><a href="../../protezirovanie/podgotovka-kulti/index.html">Подготовка культи</a><a href="../../protezirovanie/shkola-hodby/index.html">Школа ходьбы</a><a href="../../reabilitaciya/index.html">Реабилитационный центр</a></nav></div></section>
+<section class="sec" style="padding-top:0"><div class="wrap"><div class="cta-band cta-f"><div class="cta-photo" aria-hidden="true"><img src="../../assets/img/real-zdanie.webp" alt="" loading="lazy" width="1400" height="933"></div><canvas class="rb rb-cta" aria-hidden="true" data-c="crimson" data-y0="1.02" data-y1="-.04" data-curve=".05" data-waves="1" data-band=".3" data-lines="36" data-alpha=".85" data-twist="1.6" data-fade="both" data-w="1.1"></canvas><div class="cta-l"><h2 class="t-h2">Расскажите о ситуации — подскажем, <em class="ul">с чего начать</em></h2><p>Пришлите выписку или позвоните. Ортопед посмотрит документы бесплатно и скажет, что можно сделать и в какие сроки.</p><ul><li>Консультация и разбор документов — бесплатно</li><li>Подскажем, что поправить в ИПРА</li><li>Принимаем пациентов со всей России</li></ul><a class="hero-tel" href="tel:88002012126"><svg class="li" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h3.5l1.5 4.5-2.2 1.4a11 11 0 0 0 6.3 6.3l1.4-2.2L20 15.5V19a1 1 0 0 1-1 1A16 16 0 0 1 4 5a1 1 0 0 1 1-1z"/></svg><span>8 800 201-21-26<small>Бесплатно по России, пн–пт 8:00–18:00</small></span></a></div><div class="cta-fc" id="zayavka"><h3>Заявка на консультацию</h3><p>Ортопед перезвонит в течение 2 часов в рабочее время.</p><form class="form" novalidate><div class="row2"><div class="field"><label for="f39n">Имя</label><input id="f39n" type="text" autocomplete="name" required><span class="e">Укажите имя</span></div><div class="field"><label for="f39t">Телефон</label><input id="f39t" type="tel" inputmode="tel" autocomplete="tel" placeholder="+7" required><span class="e">Введите номер полностью</span></div></div><div class="field"><label for="f39s">Что нужно</label><select id="f39s"><option>Протезирование ноги</option><option>Протезирование руки</option><option>Ремонт или замена гильзы</option><option>Реабилитация</option><option>Пока не знаю — нужна консультация</option></select></div><div class="field"><label for="f39m">Коротко о ситуации</label><textarea id="f39m" placeholder="Уровень ампутации, когда была операция, есть ли ИПРА"></textarea></div><label class="file"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 11.5l-8.2 8.2a5 5 0 0 1-7-7L13 4.5a3.3 3.3 0 0 1 4.7 4.7l-8.3 8.3a1.7 1.7 0 0 1-2.4-2.4l7.6-7.6"/></svg><span>Прикрепить выписку или фото</span><input type="file" multiple accept="image/*,.pdf,.heic"></label><div class="files"></div><label class="consent"><input type="checkbox" required><span>Согласен на обработку персональных данных по <a href="../../documents/privacy/index.html">политике конфиденциальности</a></span></label><button class="btn btn-primary" type="submit">Отправить заявку</button></form><div class="ok"><div class="ok-i"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></div><h3>Заявка отправлена</h3><p>Ортопед посмотрит информацию и перезвонит в течение 2 часов в рабочее время.</p></div></div></div><nav class="rel" aria-label="Смежные разделы"><span>Смотрите также</span><a href="../../protezirovanie/posle-amputacii/index.html">После ампутации</a><a href="../../protezirovanie/podgotovka-kulti/index.html">Подготовка культи</a><a href="../../protezirovanie/shkola-hodby/index.html">Школа ходьбы</a><a href="../../reabilitaciya/index.html">Реабилитационный центр</a></nav></div></section>
 
 </main>
 <footer class="ftr ftr2">
