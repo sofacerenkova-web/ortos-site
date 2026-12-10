@@ -1137,6 +1137,77 @@ main.pg2 .rel a:hover{background:var(--ink);color:#fff}
 @media (max-width:400px){main.pg2 .phero .facts{grid-template-columns:1fr}}
 
 </style>
+<style id="hdr-v2">
+.hdr.hdr2{background:transparent!important;box-shadow:none!important;border:0!important;padding-top:12px;-webkit-backdrop-filter:none!important;backdrop-filter:none!important}
+.hdr2 .h2-card{display:grid;grid-template-columns:auto minmax(0,1fr) auto;align-items:stretch;gap:clamp(12px,1.6vw,26px);background:#fff;border-radius:26px;box-shadow:0 14px 40px -24px rgba(13,43,58,.4),0 1px 3px rgba(13,43,58,.05);padding:10px clamp(12px,1.4vw,20px) 10px 10px;transition:padding .35s var(--ease),border-radius .35s}
+.hdr2 .h2-logo{display:flex;align-items:center;gap:12px;padding:6px clamp(8px,1vw,16px);border:0;box-shadow:none;background:none}
+.hdr2 .h2-logo .brand-mark{width:clamp(40px,3.6vw,54px);height:auto}
+.hdr2 .h2-logo .brand-word{width:clamp(96px,8.4vw,128px);height:auto;display:block}
+.hdr2 .h2-logo .brand-sub{display:block;font-size:11.5px;color:var(--muted);margin-top:3px;white-space:nowrap}
+.hdr2 .h2-main{display:flex;flex-direction:column;justify-content:center;gap:8px;min-width:0}
+.hdr2 .h2-top{display:flex;align-items:center;gap:clamp(8px,1vw,16px);flex-wrap:nowrap;overflow:hidden;max-height:70px;transition:max-height .35s var(--ease),opacity .3s}
+.hdr2 .h2-info{display:flex;align-items:center;gap:10px;font-size:13.5px;line-height:1.3;color:var(--ink);white-space:nowrap}
+.hdr2 .h2-ic,.hdr2 .h2-round{flex:0 0 auto;width:42px;height:42px;border-radius:50%;background:var(--mist);display:grid;place-items:center;color:var(--crimson);transition:background .3s,color .3s}
+.hdr2 svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+.hdr2 svg.fill{fill:currentColor;stroke:none}
+.hdr2 .h2-round{color:var(--ink)}
+.hdr2 .h2-round:hover{background:var(--ink);color:#fff}
+.hdr2 .h2-eye{display:inline-flex;align-items:center;gap:8px;height:42px;padding:0 16px 0 12px;border:0;border-radius:999px;background:var(--mist);color:var(--ink);font:inherit;font-size:13.5px;cursor:pointer;white-space:nowrap;margin-left:auto;transition:background .3s}
+.hdr2 .h2-eye svg{width:26px;height:26px;color:var(--ink)}
+.hdr2 .h2-eye:hover,.hdr2 .h2-eye[aria-pressed="true"]{background:var(--mist-2)}
+.hdr2 .h2-eye[aria-pressed="true"] span::after{content:" ✓";color:var(--crimson)}
+.hdr2 .h2-bot{display:flex;align-items:center;gap:16px;min-width:0}
+.hdr2 .nav{margin:0;gap:4px;flex-wrap:nowrap}
+.hdr2 .nav>a,.hdr2 .nav .dd>a{display:inline-flex;align-items:center;gap:6px;padding:10px 18px;border-radius:999px;font-size:15px;font-weight:500;color:var(--ink);transition:background .3s,color .3s,box-shadow .3s}
+.hdr2 .nav>a::after,.hdr2 .nav .dd>a::after{display:none!important}
+.hdr2 .nav>a:hover,.hdr2 .nav .dd>a:hover{background:var(--mist)}
+.hdr2 .nav>a.is-on,.hdr2 .nav .dd>a.is-on{background:var(--bay-2);color:#fff;font-weight:700;box-shadow:0 10px 22px -12px rgba(46,120,150,.9)}
+.hdr2 .nav .chev{width:11px;height:11px;stroke-width:1.8}
+.hdr2 .dd-menu{top:calc(100% + 6px)}
+.hdr2 .h2-side{display:flex;flex-direction:column;align-items:flex-end;justify-content:center;gap:8px}
+.hdr2 .h2-cta{display:inline-flex;align-items:center;justify-content:center;height:52px;padding:0 30px;border-radius:999px;background:linear-gradient(180deg,var(--crimson-2),var(--crimson));color:#fff;font-weight:700;font-size:15px;white-space:nowrap;box-shadow:0 14px 30px -14px rgba(182,16,58,.75);transition:transform .3s var(--ease),box-shadow .3s}
+.hdr2 .h2-cta:hover{transform:translateY(-2px)}
+.hdr2 .h2-tel{font-weight:800;font-size:clamp(16px,1.3vw,19px);color:var(--ink);white-space:nowrap;letter-spacing:.01em;padding-right:4px}
+.hdr2 .burger{align-self:center}
+.hdr.hdr2.is-scrolled .h2-top{max-height:0;opacity:0}
+.hdr.hdr2.is-scrolled .h2-card{padding-block:6px}
+.hdr.hdr2.is-scrolled .h2-side .h2-cta{height:44px}
+@media (max-width:1400px){.hdr2 .h2-eye span{display:none}.hdr2 .h2-eye{padding:0 10px}}
+@media (max-width:1280px){.hdr2 .h2-info:nth-of-type(2){display:none}.hdr2 .nav>a,.hdr2 .nav .dd>a{padding:9px 13px;font-size:14.5px}}
+@media (max-width:1180px){.hdr2 .h2-eye span{display:none}.hdr2 .h2-eye{padding:0 12px}.hdr2 .h2-logo .brand-sub{display:none}.hdr2 .nav>a,.hdr2 .nav .dd>a{padding:8px 10px;font-size:14px}.hdr2 .h2-tel{font-size:15px}}
+@media (min-width:981px){.hdr2 .burger{display:none}}
+@media (max-width:980px){
+ .hdr2 .h2-card{grid-template-columns:auto 1fr auto;border-radius:20px;align-items:center;padding:8px 10px}
+ .hdr2 .h2-main{display:none}
+ .hdr2 .h2-side{justify-self:end}
+ .hdr2 .h2-top,.hdr2 .nav{display:none}
+ .hdr2 .h2-main{align-items:flex-end}
+ .hdr2 .h2-side .h2-cta{display:none}
+ .hdr2 .h2-bot{justify-content:flex-end}
+ .hdr2 .h2-logo{border:0;padding:4px 6px;background:none}
+}
+@media (max-width:480px){.hdr2 .h2-tel{font-size:14px}}
+/* под новую высоту шапки */
+@media (min-width:981px){.hv{padding-top:clamp(190px,22vh,220px)!important}.hv-media{top:0!important}.phero{padding-top:clamp(200px,24vh,240px)!important}}
+@media (max-width:980px){.hv{padding-top:96px!important}.phero{padding-top:110px!important}}
+/* версия для слабовидящих */
+html.a11y{font-size:118%}
+html.a11y body{--muted:#1E2F37;--text:#06161D;--line:rgba(13,43,58,.35);letter-spacing:.01em}
+html.a11y body a:not(.btn):not(.h2-cta):not(.pill):not(.way):not(.duo-p){text-decoration:underline;text-underline-offset:3px}
+html.a11y canvas.rb,html.a11y .hero-ribbon{display:none!important}
+html.a11y *{animation:none!important;transition:none!important}
+html.a11y .hv-media::after{background:linear-gradient(90deg,var(--mist) 0%,var(--mist) 40%,rgba(237,242,243,.6) 70%)!important}
+</style>
+<style id="final-v1">#page-home #o-kompanii .head .t-h2-wide{max-width:30ch}#o-kompanii .head{grid-template-columns:minmax(0,1.55fr) minmax(0,.75fr)}#princzipy .story-no{display:none}</style>
+<style id="mega-v1">
+.hdr2 .dd-mega{display:grid!important;grid-template-columns:repeat(3,minmax(190px,1fr));gap:4px 18px;min-width:660px;padding:16px}
+.hdr2 .dd-mega .mm-col{display:flex;flex-direction:column}
+.hdr2 .dd-mega .mm-h{font-weight:700!important;color:var(--crimson)!important;font-size:15px!important;border-bottom:1px solid var(--line);border-radius:12px 12px 0 0!important;margin-bottom:4px}
+.hdr2 .dd-mega .mm-foot{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:4px;margin-top:8px;padding-top:10px;border-top:1px solid var(--line)}
+.hdr2 .dd-mega .mm-foot a{font-size:13.5px!important;padding:8px 12px!important;background:var(--mist);border-radius:999px!important}
+.hdr2 .dd-mega .mm-foot a:hover{background:var(--mist-2)}
+.mnav .mg-sub{display:block;font-size:11.5px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--crimson);margin:14px 0 4px}
+</style>
 <style id="inner-v3">
 /* ===== inner-v3: ритм, разнообразие секций, аккуратный первый экран ===== */
 main.pg2{--maxw:1200px}
@@ -1217,78 +1288,8 @@ main.pg2 .art{background:#fff;border-radius:28px;padding:clamp(26px,4vw,64px);bo
 }
 @media (max-width:400px){main.pg2 .phero .facts{grid-template-columns:1fr 1fr!important}main.pg2 .phero .facts b{font-size:18px}main.pg2 .phero .facts span{font-size:12.5px}}
 main.pg2 .dark .head>.t-lead,main.pg2 .dark .t-lead{color:rgba(255,255,255,.74)!important}
+main.pg2 .phero .arch{isolation:isolate;-webkit-mask-image:-webkit-radial-gradient(white,black);background:transparent!important}
 
-</style>
-<style id="hdr-v2">
-.hdr.hdr2{background:transparent!important;box-shadow:none!important;border:0!important;padding-top:12px;-webkit-backdrop-filter:none!important;backdrop-filter:none!important}
-.hdr2 .h2-card{display:grid;grid-template-columns:auto minmax(0,1fr) auto;align-items:stretch;gap:clamp(12px,1.6vw,26px);background:#fff;border-radius:26px;box-shadow:0 14px 40px -24px rgba(13,43,58,.4),0 1px 3px rgba(13,43,58,.05);padding:10px clamp(12px,1.4vw,20px) 10px 10px;transition:padding .35s var(--ease),border-radius .35s}
-.hdr2 .h2-logo{display:flex;align-items:center;gap:12px;padding:6px clamp(8px,1vw,16px);border:0;box-shadow:none;background:none}
-.hdr2 .h2-logo .brand-mark{width:clamp(40px,3.6vw,54px);height:auto}
-.hdr2 .h2-logo .brand-word{width:clamp(96px,8.4vw,128px);height:auto;display:block}
-.hdr2 .h2-logo .brand-sub{display:block;font-size:11.5px;color:var(--muted);margin-top:3px;white-space:nowrap}
-.hdr2 .h2-main{display:flex;flex-direction:column;justify-content:center;gap:8px;min-width:0}
-.hdr2 .h2-top{display:flex;align-items:center;gap:clamp(8px,1vw,16px);flex-wrap:nowrap;overflow:hidden;max-height:70px;transition:max-height .35s var(--ease),opacity .3s}
-.hdr2 .h2-info{display:flex;align-items:center;gap:10px;font-size:13.5px;line-height:1.3;color:var(--ink);white-space:nowrap}
-.hdr2 .h2-ic,.hdr2 .h2-round{flex:0 0 auto;width:42px;height:42px;border-radius:50%;background:var(--mist);display:grid;place-items:center;color:var(--crimson);transition:background .3s,color .3s}
-.hdr2 svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
-.hdr2 svg.fill{fill:currentColor;stroke:none}
-.hdr2 .h2-round{color:var(--ink)}
-.hdr2 .h2-round:hover{background:var(--ink);color:#fff}
-.hdr2 .h2-eye{display:inline-flex;align-items:center;gap:8px;height:42px;padding:0 16px 0 12px;border:0;border-radius:999px;background:var(--mist);color:var(--ink);font:inherit;font-size:13.5px;cursor:pointer;white-space:nowrap;margin-left:auto;transition:background .3s}
-.hdr2 .h2-eye svg{width:26px;height:26px;color:var(--ink)}
-.hdr2 .h2-eye:hover,.hdr2 .h2-eye[aria-pressed="true"]{background:var(--mist-2)}
-.hdr2 .h2-eye[aria-pressed="true"] span::after{content:" ✓";color:var(--crimson)}
-.hdr2 .h2-bot{display:flex;align-items:center;gap:16px;min-width:0}
-.hdr2 .nav{margin:0;gap:4px;flex-wrap:nowrap}
-.hdr2 .nav>a,.hdr2 .nav .dd>a{display:inline-flex;align-items:center;gap:6px;padding:10px 18px;border-radius:999px;font-size:15px;font-weight:500;color:var(--ink);transition:background .3s,color .3s,box-shadow .3s}
-.hdr2 .nav>a::after,.hdr2 .nav .dd>a::after{display:none!important}
-.hdr2 .nav>a:hover,.hdr2 .nav .dd>a:hover{background:var(--mist)}
-.hdr2 .nav>a.is-on,.hdr2 .nav .dd>a.is-on{background:var(--bay-2);color:#fff;font-weight:700;box-shadow:0 10px 22px -12px rgba(46,120,150,.9)}
-.hdr2 .nav .chev{width:11px;height:11px;stroke-width:1.8}
-.hdr2 .dd-menu{top:calc(100% + 6px)}
-.hdr2 .h2-side{display:flex;flex-direction:column;align-items:flex-end;justify-content:center;gap:8px}
-.hdr2 .h2-cta{display:inline-flex;align-items:center;justify-content:center;height:52px;padding:0 30px;border-radius:999px;background:linear-gradient(180deg,var(--crimson-2),var(--crimson));color:#fff;font-weight:700;font-size:15px;white-space:nowrap;box-shadow:0 14px 30px -14px rgba(182,16,58,.75);transition:transform .3s var(--ease),box-shadow .3s}
-.hdr2 .h2-cta:hover{transform:translateY(-2px)}
-.hdr2 .h2-tel{font-weight:800;font-size:clamp(16px,1.3vw,19px);color:var(--ink);white-space:nowrap;letter-spacing:.01em;padding-right:4px}
-.hdr2 .burger{align-self:center}
-.hdr.hdr2.is-scrolled .h2-top{max-height:0;opacity:0}
-.hdr.hdr2.is-scrolled .h2-card{padding-block:6px}
-.hdr.hdr2.is-scrolled .h2-side .h2-cta{height:44px}
-@media (max-width:1400px){.hdr2 .h2-eye span{display:none}.hdr2 .h2-eye{padding:0 10px}}
-@media (max-width:1280px){.hdr2 .h2-info:nth-of-type(2){display:none}.hdr2 .nav>a,.hdr2 .nav .dd>a{padding:9px 13px;font-size:14.5px}}
-@media (max-width:1180px){.hdr2 .h2-eye span{display:none}.hdr2 .h2-eye{padding:0 12px}.hdr2 .h2-logo .brand-sub{display:none}.hdr2 .nav>a,.hdr2 .nav .dd>a{padding:8px 10px;font-size:14px}.hdr2 .h2-tel{font-size:15px}}
-@media (min-width:981px){.hdr2 .burger{display:none}}
-@media (max-width:980px){
- .hdr2 .h2-card{grid-template-columns:auto 1fr auto;border-radius:20px;align-items:center;padding:8px 10px}
- .hdr2 .h2-main{display:none}
- .hdr2 .h2-side{justify-self:end}
- .hdr2 .h2-top,.hdr2 .nav{display:none}
- .hdr2 .h2-main{align-items:flex-end}
- .hdr2 .h2-side .h2-cta{display:none}
- .hdr2 .h2-bot{justify-content:flex-end}
- .hdr2 .h2-logo{border:0;padding:4px 6px;background:none}
-}
-@media (max-width:480px){.hdr2 .h2-tel{font-size:14px}}
-/* под новую высоту шапки */
-@media (min-width:981px){.hv{padding-top:clamp(190px,22vh,220px)!important}.hv-media{top:0!important}.phero{padding-top:clamp(200px,24vh,240px)!important}}
-@media (max-width:980px){.hv{padding-top:96px!important}.phero{padding-top:110px!important}}
-/* версия для слабовидящих */
-html.a11y{font-size:118%}
-html.a11y body{--muted:#1E2F37;--text:#06161D;--line:rgba(13,43,58,.35);letter-spacing:.01em}
-html.a11y body a:not(.btn):not(.h2-cta):not(.pill):not(.way):not(.duo-p){text-decoration:underline;text-underline-offset:3px}
-html.a11y canvas.rb,html.a11y .hero-ribbon{display:none!important}
-html.a11y *{animation:none!important;transition:none!important}
-html.a11y .hv-media::after{background:linear-gradient(90deg,var(--mist) 0%,var(--mist) 40%,rgba(237,242,243,.6) 70%)!important}
-</style>
-<style id="final-v1">#page-home #o-kompanii .head .t-h2-wide{max-width:30ch}#o-kompanii .head{grid-template-columns:minmax(0,1.55fr) minmax(0,.75fr)}#princzipy .story-no{display:none}</style>
-<style id="mega-v1">
-.hdr2 .dd-mega{display:grid!important;grid-template-columns:repeat(3,minmax(190px,1fr));gap:4px 18px;min-width:660px;padding:16px}
-.hdr2 .dd-mega .mm-col{display:flex;flex-direction:column}
-.hdr2 .dd-mega .mm-h{font-weight:700!important;color:var(--crimson)!important;font-size:15px!important;border-bottom:1px solid var(--line);border-radius:12px 12px 0 0!important;margin-bottom:4px}
-.hdr2 .dd-mega .mm-foot{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:4px;margin-top:8px;padding-top:10px;border-top:1px solid var(--line)}
-.hdr2 .dd-mega .mm-foot a{font-size:13.5px!important;padding:8px 12px!important;background:var(--mist);border-radius:999px!important}
-.hdr2 .dd-mega .mm-foot a:hover{background:var(--mist-2)}
-.mnav .mg-sub{display:block;font-size:11.5px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--crimson);margin:14px 0 4px}
 </style>
 </head>
 <body>
@@ -1359,7 +1360,7 @@ html.a11y .hv-media::after{background:linear-gradient(90deg,var(--mist) 0%,var(-
       <p class="t-lead">Все разделы сайта на одной странице: протезирование, виды протезов, оплата и документы, подготовка и восстановление, статьи и информация для пациентов.</p>
       <div class="hero-act"><a class="btn btn-primary" href="../kontakty/index.html#nachalo" data-form>Записаться на консультацию<svg class="li" viewBox="0 0 24 24" aria-hidden="true"><path d="M4.5 12h15M13.5 6l6 6-6 6"/></svg></a><a class="hero-tel" href="tel:88002012126"><svg class="li" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h3.5l1.5 4.5-2.2 1.4a11 11 0 0 0 6.3 6.3l1.4-2.2L20 15.5V19a1 1 0 0 1-1 1A16 16 0 0 1 4 5a1 1 0 0 1 1-1z"/></svg><span>8 800 201-21-26<small>Бесплатно по России</small></span></a></div>
     </div>
-    <div class="arch"><img src="../assets/img/img-22-ef86933bce.webp" alt="Здание центра ОРТОС" width="1122" height="1402" style="object-position:60% 50%"></div>
+    <div class="arch"><img src="../assets/img/real-zdanie.webp" alt="Здание центра ОРТОС" width="1122" height="1402" style="object-position:60% 50%"></div>
   </div>
   <div class="facts"><div><b>Протезирование</b><span>руки и ноги</span></div><div><b>Оплата</b><span>ИПРА и сертификат</span></div><div><b>Статьи</b><span>ответы на вопросы</span></div><div><b>Вся Россия</b><span>пациентам из других городов</span></div></div>
 </div><svg class="ph-wave" viewBox="0 0 1440 140" preserveAspectRatio="none" aria-hidden="true"><path d="M0 110 C 420 150 920 140 1440 60 V140 H0z"/></svg><canvas class="rb rb-ph" aria-hidden="true" data-c="crimson" data-y0=".98" data-y1=".2" data-curve=".05" data-waves="1" data-band=".22" data-lines="40" data-alpha=".9" data-twist="1.7" data-fade="left" data-w="1.15"></canvas></section>
@@ -1368,7 +1369,7 @@ html.a11y .hv-media::after{background:linear-gradient(90deg,var(--mist) 0%,var(-
 <section class="sec" style="padding-top:0"><div class="wrap faq"><div class="faq-head"><h2 class="t-h2">Коротко о <em class="ul">главном</em></h2><p>Не нашли ответ? Позвоните — ответим или соединим с ортопедом.</p><a class="hero-tel" href="tel:88002012126"><svg class="li" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h3.5l1.5 4.5-2.2 1.4a11 11 0 0 0 6.3 6.3l1.4-2.2L20 15.5V19a1 1 0 0 1-1 1A16 16 0 0 1 4 5a1 1 0 0 1 1-1z"/></svg><span>8 800 201-21-26<small>Бесплатно по России</small></span></a></div><div class="acc">
       <details open><summary>Не нашли нужный раздел?<i></i></summary><div>Позвоните 8 800 201-21-26 — подскажем.</div></details>
     </div></div></section>
-<section class="sec" style="padding-top:0"><div class="wrap"><div class="cta-band"><div class="cta-photo" aria-hidden="true"><img src="../assets/img/img-22-ef86933bce.webp" alt="" loading="lazy" width="1400" height="933"></div><canvas class="rb rb-cta" aria-hidden="true" data-c="crimson" data-y0="1.02" data-y1="-.04" data-curve=".05" data-waves="1" data-band=".3" data-lines="36" data-alpha=".85" data-twist="1.6" data-fade="both" data-w="1.1"></canvas><div><h2 class="t-h2">Расскажите о ситуации — подскажем, <em class="ul">с чего начать</em></h2><p>Пришлите выписку или позвоните. Ортопед посмотрит документы бесплатно и скажет, что можно сделать и в какие сроки.</p></div><div class="cta-act"><a class="btn btn-primary" href="../kontakty/index.html#nachalo" data-form>Записаться на консультацию<svg class="li" viewBox="0 0 24 24" aria-hidden="true"><path d="M4.5 12h15M13.5 6l6 6-6 6"/></svg></a><a class="hero-tel" href="tel:88002012126"><svg class="li" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h3.5l1.5 4.5-2.2 1.4a11 11 0 0 0 6.3 6.3l1.4-2.2L20 15.5V19a1 1 0 0 1-1 1A16 16 0 0 1 4 5a1 1 0 0 1 1-1z"/></svg><span>8 800 201-21-26<small>Бесплатно по России, пн–пт 8:00–18:00</small></span></a></div></div><nav class="rel" aria-label="Смежные разделы"><span>Смотрите также</span><a href="../protezirovanie/index.html">Протезирование</a><a href="../kontakty/index.html">Контакты</a></nav></div></section>
+<section class="sec" style="padding-top:0"><div class="wrap"><div class="cta-band"><div class="cta-photo" aria-hidden="true"><img src="../assets/img/real-zdanie.webp" alt="" loading="lazy" width="1400" height="933"></div><canvas class="rb rb-cta" aria-hidden="true" data-c="crimson" data-y0="1.02" data-y1="-.04" data-curve=".05" data-waves="1" data-band=".3" data-lines="36" data-alpha=".85" data-twist="1.6" data-fade="both" data-w="1.1"></canvas><div><h2 class="t-h2">Расскажите о ситуации — подскажем, <em class="ul">с чего начать</em></h2><p>Пришлите выписку или позвоните. Ортопед посмотрит документы бесплатно и скажет, что можно сделать и в какие сроки.</p></div><div class="cta-act"><a class="btn btn-primary" href="../kontakty/index.html#nachalo" data-form>Записаться на консультацию<svg class="li" viewBox="0 0 24 24" aria-hidden="true"><path d="M4.5 12h15M13.5 6l6 6-6 6"/></svg></a><a class="hero-tel" href="tel:88002012126"><svg class="li" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h3.5l1.5 4.5-2.2 1.4a11 11 0 0 0 6.3 6.3l1.4-2.2L20 15.5V19a1 1 0 0 1-1 1A16 16 0 0 1 4 5a1 1 0 0 1 1-1z"/></svg><span>8 800 201-21-26<small>Бесплатно по России, пн–пт 8:00–18:00</small></span></a></div></div><nav class="rel" aria-label="Смежные разделы"><span>Смотрите также</span><a href="../protezirovanie/index.html">Протезирование</a><a href="../kontakty/index.html">Контакты</a></nav></div></section>
 
 </main>
 <footer class="ftr ftr2">
