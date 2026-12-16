@@ -1349,6 +1349,35 @@ html.a11y .hv-media::after{background:linear-gradient(90deg,var(--mist) 0%,var(-
 @media (max-width:980px){.dock{display:none}}
 @media (max-width:760px){.mbar{display:grid;grid-template-columns:1fr 1fr 1.4fr;position:fixed;left:0;right:0;bottom:0;z-index:60;height:68px;background:rgba(255,255,255,.96);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);box-shadow:0 -1px 0 var(--line)}.mbar a{display:flex;align-items:center;justify-content:center;font-weight:700;font-size:14.5px;border-right:1px solid var(--line)}.mbar a:last-child{background:var(--crimson);color:#fff;border:0}}
 .dock .btn-primary{color:#fff}#zayavka{scroll-margin-top:150px}@media (max-width:760px){body{padding-bottom:68px}}</style>
+<style id="dock2-css">.dock{left:50%!important;right:auto!important;bottom:14px!important;width:min(calc(100% - 2*var(--gut,24px)),1420px);transform:translate(-50%,140%)!important}
+.dock.is-on{transform:translate(-50%,0)!important}
+.dock-in{background:#fff!important;color:var(--ink)!important;border-radius:26px;padding:10px 10px 10px clamp(18px,1.6vw,26px)!important;gap:clamp(8px,.9vw,14px)!important;box-shadow:0 18px 50px -22px rgba(13,43,58,.45),0 1px 3px rgba(13,43,58,.06)!important}
+.dock-t{color:var(--ink)!important;font-family:var(--serif);font-size:clamp(16px,1.25vw,19px)!important;line-height:1.25}
+.dock .cf{flex-direction:row!important;align-items:center;gap:10px;padding:6px 16px 6px 6px!important;border:0!important;border-radius:999px;background:var(--mist)}
+.dock .cf:hover{background:var(--mist-2,#E3EBED)}
+.dock .cf::before{content:"";flex:0 0 38px;height:38px;border-radius:50%;background:#fff center/18px no-repeat}
+.dock .cf:nth-of-type(1)::before{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23B6103A' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 4h3.5l1.5 4.5-2.2 1.4a11 11 0 0 0 6.3 6.3l1.4-2.2L20 15.5V19a1 1 0 0 1-1 1A16 16 0 0 1 4 5a1 1 0 0 1 1-1z'/%3E%3C/svg%3E")}
+.dock .cf:nth-of-type(2)::before{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23B6103A' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'%3E%3Crect x='3' y='5' width='18' height='14' rx='2'/%3E%3Cpath d='M3.5 6.5l8.5 6 8.5-6'/%3E%3C/svg%3E")}
+.dock .cf:nth-of-type(3)::before{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23B6103A' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M20 12a8 8 0 0 1-11.6 7.1L4 20l1-4.2A8 8 0 1 1 20 12z'/%3E%3C/svg%3E")}
+.dock .cf .k,.dock .cf .v{display:block}
+.dock .cf>span{display:block}
+.dock .cf{display:grid!important;grid-template-columns:38px auto;grid-template-rows:auto auto;column-gap:10px;row-gap:0}
+.dock .cf::before{grid-row:1/3}
+.dock .cf .k{color:var(--muted)!important;font-size:10px;letter-spacing:.1em;align-self:end}
+.dock .cf .v{color:var(--ink)!important;font-size:15.5px!important;font-weight:700!important;align-self:start}
+.dock .cf i{display:none}
+.dock .cf.is-done{box-shadow:0 0 0 2px rgba(30,122,82,.45) inset}
+.dock .btn-primary{min-height:52px!important;height:52px;border-radius:999px;text-transform:none!important;letter-spacing:0!important;font-size:15px!important;font-weight:700;padding:0 30px!important;background:linear-gradient(180deg,var(--crimson-2,#D12A52),var(--crimson,#B6103A))!important;box-shadow:0 14px 30px -14px rgba(182,16,58,.75)}
+.dock .btn-primary:hover{background:linear-gradient(180deg,var(--crimson-2,#D12A52),var(--crimson,#B6103A))!important;color:#fff!important;transform:translateY(-2px)}
+.dock-chat{width:52px!important;height:52px!important;background:var(--ink)!important;box-shadow:none!important}
+.dock-chat svg{width:22px!important;height:22px!important}
+@media (max-width:1240px){.dock .cf:nth-of-type(2){display:none!important}}
+.mbar{left:10px!important;right:10px!important;bottom:10px!important;height:60px!important;border-radius:20px;overflow:hidden;background:#fff!important;box-shadow:0 14px 40px -18px rgba(13,43,58,.5)!important}
+.mbar a{color:var(--ink);border-right:1px solid rgba(13,43,58,.08)!important}
+.mbar a:last-child{background:linear-gradient(180deg,var(--crimson-2,#D12A52),var(--crimson,#B6103A))!important;color:#fff!important}
+@media (max-width:760px){body{padding-bottom:84px!important}}
+.dock .cf .k{white-space:nowrap}.dock-t{white-space:nowrap}
+</style>
 </head>
 <body>
 <div class="pre" id="pre" role="status" aria-label="Загрузка сайта ОРТОС">
@@ -1520,8 +1549,8 @@ html.a11y .hv-media::after{background:linear-gradient(90deg,var(--mist) 0%,var(-
 
 <div class="dock" id="dock" aria-label="Быстрая связь">
   <div class="dock-in">
-    <span class="dock-t">Расскажите о ситуации — ответим в тот же день</span>
-    <button class="cf" type="button" data-copy="8 800 201-21-26"><span class="k">Телефон</span><span class="v">8 800 201-21-26</span><i aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="9" y="9" width="11" height="11" rx="2.4"/><path d="M5 15H4.5A1.5 1.5 0 0 1 3 13.5v-9A1.5 1.5 0 0 1 4.5 3h9A1.5 1.5 0 0 1 15 4.5V5"/></svg></i></button><button class="cf" type="button" data-copy="info@ortos.ru"><span class="k">Почта</span><span class="v">info@ortos.ru</span><i aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="9" y="9" width="11" height="11" rx="2.4"/><path d="M5 15H4.5A1.5 1.5 0 0 1 3 13.5v-9A1.5 1.5 0 0 1 4.5 3h9A1.5 1.5 0 0 1 15 4.5V5"/></svg></i></button><button class="cf" type="button" data-copy="8 913 790 20 10"><span class="k">WhatsApp · Telegram</span><span class="v">8 913 790 20 10</span><i aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="9" y="9" width="11" height="11" rx="2.4"/><path d="M5 15H4.5A1.5 1.5 0 0 1 3 13.5v-9A1.5 1.5 0 0 1 4.5 3h9A1.5 1.5 0 0 1 15 4.5V5"/></svg></i></button>
+    <span class="dock-t">Ответим в тот же день</span>
+    <button class="cf" type="button" data-copy="8 800 201-21-26"><span class="k">Телефон</span><span class="v">8 800 201-21-26</span><i aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="9" y="9" width="11" height="11" rx="2.4"/><path d="M5 15H4.5A1.5 1.5 0 0 1 3 13.5v-9A1.5 1.5 0 0 1 4.5 3h9A1.5 1.5 0 0 1 15 4.5V5"/></svg></i></button><button class="cf" type="button" data-copy="info@ortos.ru"><span class="k">Почта</span><span class="v">info@ortos.ru</span><i aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="9" y="9" width="11" height="11" rx="2.4"/><path d="M5 15H4.5A1.5 1.5 0 0 1 3 13.5v-9A1.5 1.5 0 0 1 4.5 3h9A1.5 1.5 0 0 1 15 4.5V5"/></svg></i></button><button class="cf" type="button" data-copy="8 913 790 20 10"><span class="k">Мессенджеры</span><span class="v">8 913 790 20 10</span><i aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="9" y="9" width="11" height="11" rx="2.4"/><path d="M5 15H4.5A1.5 1.5 0 0 1 3 13.5v-9A1.5 1.5 0 0 1 4.5 3h9A1.5 1.5 0 0 1 15 4.5V5"/></svg></i></button>
     <a class="btn btn-primary" href="#zayavka">Оставить заявку</a>
     <div class="dock-msg">
       <div class="dock-list"><a href="https://wa.me/79137902010" target="_blank" rel="noopener">WhatsApp</a><a href="https://t.me/ortos" target="_blank" rel="noopener">Telegram</a><a href="https://max.ru/" target="_blank" rel="noopener">MAX</a></div>
