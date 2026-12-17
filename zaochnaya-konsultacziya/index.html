@@ -1531,7 +1531,7 @@ html.a11y .hv-media::after{background:linear-gradient(90deg,var(--mist) 0%,var(-
       <p class="t-lead">Не нужно ехать, чтобы узнать, подходит ли вам реабилитация или протезирование. Пришлите документы — специалисты оценят показания и предложат план.</p>
       <div class="hero-act"><a class="btn btn-primary" href="../kontakty/index.html#nachalo" data-form>Записаться на консультацию<svg class="li" viewBox="0 0 24 24" aria-hidden="true"><path d="M4.5 12h15M13.5 6l6 6-6 6"/></svg></a><a class="hero-tel" href="tel:88002012126"><svg class="li" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h3.5l1.5 4.5-2.2 1.4a11 11 0 0 0 6.3 6.3l1.4-2.2L20 15.5V19a1 1 0 0 1-1 1A16 16 0 0 1 4 5a1 1 0 0 1 1-1z"/></svg><span>8 800 201-21-26<small>Бесплатно по России</small></span></a></div>
     </div>
-    <div class="arch"><img src="../assets/img/besplatno-hero.webp" alt="Заочная консультация" width="1122" height="1402" style="object-position:50% 45%"></div>
+    <div class="arch"><img fetchpriority="high" src="../assets/img/besplatno-hero.webp" alt="Заочная консультация" width="1122" height="1402" style="object-position:50% 45%"></div>
   </div>
   <div class="facts"><div><b>Без поездки</b><span>по документам</span></div><div><b>info@ortos.ru</b><span>или форма на сайте</span></div><div><b>План</b><span>реабилитации</span></div><div><b>Вся Россия</b><span>и другие страны</span></div></div>
 </div><svg class="ph-wave" viewBox="0 0 1440 140" preserveAspectRatio="none" aria-hidden="true"><path d="M0 110 C 420 150 920 140 1440 60 V140 H0z"/></svg><canvas class="rb rb-ph" aria-hidden="true" data-c="crimson" data-y0=".98" data-y1=".2" data-curve=".05" data-waves="1" data-band=".22" data-lines="40" data-alpha=".9" data-twist="1.7" data-fade="left" data-w="1.15"></canvas></section>
@@ -2034,14 +2034,15 @@ html.a11y .hv-media::after{background:linear-gradient(90deg,var(--mist) 0%,var(-
     pale:[[240,150,170],[200,120,150],[150,180,196]]
   };
   var reduce=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-  var dpr=Math.min(window.devicePixelRatio||1,2);
+  var mob=window.matchMedia('(max-width:760px)').matches;
+  var dpr=Math.min(window.devicePixelRatio||1,mob?1.5:2);
   function mix(a,b,k){return[a[0]+(b[0]-a[0])*k,a[1]+(b[1]-a[1])*k,a[2]+(b[2]-a[2])*k]}
   function sm(x){x=Math.max(0,Math.min(1,x));return x*x*(3-2*x)}
   function Rb(cv){
     var d=cv.dataset,o=this;
     o.cv=cv;o.ctx=cv.getContext('2d');o.t=Math.random()*20;o.live=false;
     o.y0=+(d.y0||.8);o.y1=+(d.y1||.2);o.curve=+(d.curve||.12);o.waves=+(d.waves||1.2);
-    o.band=+(d.band||.22);o.n=+(d.lines||34);o.alpha=+(d.alpha||.9);o.twist=+(d.twist||1.4);
+    o.band=+(d.band||.22);o.n=+(d.lines||34);if(mob)o.n=Math.max(10,Math.round(o.n*.6));o.alpha=+(d.alpha||.9);o.twist=+(d.twist||1.4);
     o.speed=+(d.speed||1);o.fade=d.fade||'left';o.pal=PAL[d.c||'crimson'];o.w0=+(d.w||1.1);
     o.size();
   }
@@ -2050,11 +2051,12 @@ html.a11y .hv-media::after{background:linear-gradient(90deg,var(--mist) 0%,var(-
     this.cv.width=Math.max(1,this.W*dpr);this.cv.height=Math.max(1,this.H*dpr);
     this.ctx.setTransform(dpr,0,0,dpr,0,0);
   };
-  Rb.prototype.draw=function(){
-    var c=this.ctx,W=this.W,H=this.H,t=this.t,SEG=64,F=H*2.4+W*.3;
+  Rb.prototype.draw=function(i0,i1){
+    var c=this.ctx,W=this.W,H=this.H,t=this.t,SEG=mob?36:56,F=H*2.4+W*.3;
     if(!W||!H)return;
-    c.clearRect(0,0,W,H);
-    for(var i=0;i<this.n;i++){
+    if(i0==null){i0=0;i1=this.n}
+    if(i0===0)c.clearRect(0,0,W,H);
+    for(var i=i0;i<Math.min(i1,this.n);i++){
       var v=i/(this.n-1),pts=[],zs=0;
       for(var s=0;s<=SEG;s++){
         var u=s/SEG;
@@ -2085,21 +2087,29 @@ html.a11y .hv-media::after{background:linear-gradient(90deg,var(--mist) 0%,var(-
   };
   var all=[].slice.call(document.querySelectorAll('canvas.rb')).map(function(cv){return new Rb(cv)});
   if(!all.length)return;
-  all.forEach(function(r){r.draw()});
-  window.addEventListener('resize',function(){all.forEach(function(r){r.size();r.draw()})});
-  setTimeout(function(){all.forEach(function(r){r.size();r.draw()})},800);
-  if(reduce)return;
+  /* отрисовка порциями: в каждом кадре — только то, что укладывается в ~6 мс, чтобы не блокировать поток */
+  var idle=window.requestIdleCallback||function(f){return setTimeout(function(){f({timeRemaining:function(){return 8}})},40)};
+  /* первая отрисовка — по 4–6 линий за раз в простое браузера */
+  function first(){var jobs=[];all.forEach(function(r){r.size();for(var i=0;i<r.n;i+=(mob?4:4))jobs.push([r,i])});
+    (function step(dl){var t0=performance.now();while(jobs.length&&performance.now()-t0<8){var j=jobs.shift();j[0].draw(j[1],j[1]+4)}if(jobs.length)idle(step)})()}
+  if(document.readyState==='complete')first();else window.addEventListener('load',function(){setTimeout(first,300)});
+  var rt,lw=window.innerWidth;window.addEventListener('resize',function(){if(window.innerWidth===lw)return;lw=window.innerWidth;clearTimeout(rt);rt=setTimeout(first,250)});
+  if(reduce||mob)return; /* на телефонах — статичные ленты: экономим процессор и батарею */
   if('IntersectionObserver' in window){
     var io=new IntersectionObserver(function(es){es.forEach(function(e){all.forEach(function(r){if(r.cv===e.target)r.live=e.isIntersecting})})},{rootMargin:'80px'});
     all.forEach(function(r){io.observe(r.cv)});
   } else all.forEach(function(r){r.live=true});
-  var last=0;
+  var idx=0;
   function loop(ts){
-    var dt=last?Math.min(50,ts-last):16;last=ts;
-    all.forEach(function(r){if(r.live){r.t+=dt*.00042*r.speed;r.draw()}});
+    var t0=performance.now(),live=all.filter(function(r){return r.live}),n=live.length,done=0;
+    while(n&&done<n){var r=live[idx%n];idx++;done++;
+      var dt=r.lt?Math.min(120,ts-r.lt):16;r.lt=ts;r.t+=dt*.00042*r.speed;r.draw();
+      if(performance.now()-t0>(mob?5:7))break}
     requestAnimationFrame(loop);
   }
-  requestAnimationFrame(loop);
+  /* анимация стартует при первом движении мыши, прокрутке или касании — загрузка страницы остаётся быстрой */
+  var started=false;function start(){if(started)return;started=true;['pointermove','scroll','keydown','touchstart'].forEach(function(e){window.removeEventListener(e,start)});requestAnimationFrame(loop)}
+  ['pointermove','scroll','keydown','touchstart'].forEach(function(e){window.addEventListener(e,start,{passive:true})});
 })();
 
 </script>
